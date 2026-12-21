@@ -31,6 +31,18 @@ class RulesTest(unittest.TestCase):
         self.assertTrue(relevant)
         self.assertIn("artificial", found)
 
+    def test_neuromorphic_and_gigachat(self):
+        relevant, found = is_ai_relevant(
+            "Ученые обсудили нейроморфные системы", "Текст новости."
+        )
+        self.assertTrue(relevant)
+        self.assertIn("нейроморфн", found)
+        relevant, found = is_ai_relevant(
+            "Чувашский язык внедряют в «Гигачат»", "Текст новости."
+        )
+        self.assertTrue(relevant)
+        self.assertIn("гигачат", found)
+
     def test_lead_and_three_terms(self):
         relevant, found = is_ai_relevant(
             "Новости недели",
