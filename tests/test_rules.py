@@ -1,0 +1,38 @@
+import unittest
+
+from uab.rules import is_ai_relevant
+
+
+class RulesTest(unittest.TestCase):
+    def test_title_hit_is_positive(self):
+        relevant, found = is_ai_relevant(
+            "В вузе обсудили искусственный интеллект", "Текст новости."
+        )
+        self.assertTrue(relevant)
+        self.assertIn("искусственный интеллект", found)
+
+    def test_false_friend_is_not_positive(self):
+        relevant, _ = is_ai_relevant(
+            "Искусственное давление на рынке", "Экономическая новость."
+        )
+        self.assertFalse(relevant)
+
+    def test_digital_news_is_not_positive(self):
+        relevant, _ = is_ai_relevant(
+            "Открыт цифровой приём документов",
+            "Электронные сервисы и цифровая трансформация университета.",
+        )
+        self.assertFalse(relevant)
+
+    def test_lead_and_three_terms(self):
+        relevant, found = is_ai_relevant(
+            "Новости недели",
+            "Нейросети и ИИ обсуждали на конференции. "
+            "Также говорили про машинное обучение и датасеты.",
+        )
+        self.assertTrue(relevant)
+        self.assertGreaterEqual(len(found), 3)
+
+
+if __name__ == "__main__":
+    unittest.main()

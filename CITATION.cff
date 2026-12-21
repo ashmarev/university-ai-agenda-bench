@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Если используете датасет или код, пожалуйста, ссылайтесь на репозиторий."
+title: "University AI Agenda Bench"
+type: software
+authors:
+  - family-names: Shmarev
+    given-names: Artem
+year: 2026
+version: 0.1.0
+repository-code: "https://github.com/ashmarev/university-ai-agenda-bench"
+license: MIT
+keywords:
+  - ai-agenda
+  - university-news
+  - benchmark
+  - classification
+  - herzen

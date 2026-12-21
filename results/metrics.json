@@ -1,0 +1,115 @@
+{
+  "dataset": {
+    "name": "university-ai-agenda-bench / Herzen 2026",
+    "source": "https://herzen.spb.ru/news-events/news/",
+    "snapshot": "2026-12-07",
+    "full_size": 1405,
+    "core_size": 130,
+    "core_positive": 65,
+    "core_negative": 65,
+    "full_positive": 65,
+    "full_negative": 1340,
+    "digital_class": "removed; former digital items are binary not_ai negatives"
+  },
+  "settings": {
+    "rules": "deterministic keyword rules (title/lead/body thresholds) from uab/rules.py; recomputed for this release",
+    "embeddings_threshold": 0.08,
+    "llm_model": "yandexgpt-5.1",
+    "llm_coverage_note": "only 385 of 1405 full rows were evaluated; 112 of 130 core rows",
+    "threshold_note": "best embeddings threshold is selected on the same set and is optimistic"
+  },
+  "core_130": {
+    "rules": {
+      "label": "rules",
+      "coverage": 130,
+      "gold_total": 130,
+      "gold_positive": 65,
+      "tp": 65,
+      "fp": 2,
+      "fn": 0,
+      "tn": 63,
+      "precision": 0.97,
+      "recall": 1.0,
+      "f1": 0.985
+    },
+    "embeddings_0_08": {
+      "label": "embeddings (threshold 0.08)",
+      "coverage": 130,
+      "gold_total": 130,
+      "gold_positive": 65,
+      "tp": 56,
+      "fp": 16,
+      "fn": 9,
+      "tn": 49,
+      "precision": 0.778,
+      "recall": 0.862,
+      "f1": 0.818
+    },
+    "embeddings_best_threshold": {
+      "threshold": 0.075,
+      "f1": 0.82,
+      "precision": 0.77,
+      "recall": 0.877
+    },
+    "llm": {
+      "label": "LLM (YandexGPT 5.1)",
+      "coverage": 112,
+      "gold_total": 130,
+      "gold_positive": 65,
+      "tp": 54,
+      "fp": 13,
+      "fn": 2,
+      "tn": 43,
+      "precision": 0.806,
+      "recall": 0.964,
+      "f1": 0.878
+    }
+  },
+  "full_1405": {
+    "rules": {
+      "label": "rules",
+      "coverage": 1405,
+      "gold_total": 1405,
+      "gold_positive": 65,
+      "tp": 65,
+      "fp": 2,
+      "fn": 0,
+      "tn": 1338,
+      "precision": 0.97,
+      "recall": 1.0,
+      "f1": 0.985
+    },
+    "embeddings_0_08": {
+      "label": "embeddings (threshold 0.08)",
+      "coverage": 1405,
+      "gold_total": 1405,
+      "gold_positive": 65,
+      "tp": 56,
+      "fp": 80,
+      "fn": 9,
+      "tn": 1260,
+      "precision": 0.412,
+      "recall": 0.862,
+      "f1": 0.557
+    },
+    "embeddings_best_threshold": {
+      "threshold": 0.11,
+      "f1": 0.715,
+      "precision": 0.759,
+      "recall": 0.677
+    },
+    "llm": {
+      "label": "LLM (YandexGPT 5.1)",
+      "coverage": 385,
+      "gold_total": 1405,
+      "gold_positive": 65,
+      "tp": 54,
+      "fp": 31,
+      "fn": 2,
+      "tn": 298,
+      "precision": 0.635,
+      "recall": 0.964,
+      "f1": 0.766
+    }
+  }
+}
