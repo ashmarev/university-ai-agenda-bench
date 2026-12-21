@@ -7,6 +7,8 @@
 | `labels_manual.csv` | 130 | ручная разметка (single-annotator reference): `news_id`, `url`, `published_at`, `label`, `label_source`, `label_note` |
 | `manifest.csv` | 1 405 | весь корпус: `news_id`, `url`, `published_at`, `label`, `label_source`, `in_core`, `text_sha256` |
 | `predictions.csv` | 1 405 | предвычисленные ответы: `rules`, `embeddings_0_08`, `embedding_score`, `llm`, `llm_confidence` |
+| `mask_definition.json` | — | версионированная маска кандидатов: core, adjacent, excluded |
+| `mask_candidates.csv` | 170 | кандидаты маски; 65 `ai`, 19 `not_ai`, 86 `unreviewed` |
 
 ## Метки
 
