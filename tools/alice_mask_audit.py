@@ -136,6 +136,11 @@ def main() -> int:
         default=str(ROOT / "cache" / "texts_full.jsonl"),
         help="полный локальный кэш текстов (1405 строк)",
     )
+    parser.add_argument(
+        "--manifest",
+        default=str(ROOT / "data" / "herzen-2026" / "manifest.csv"),
+        help="манифест проверяемого корпуса (news_id в первой колонке)",
+    )
     parser.add_argument("--definition", default="")
     parser.add_argument("--out", default=str(ROOT / "results" / "alice_mask_audit.json"))
     parser.add_argument("--checkpoint", default=str(ROOT / "cache" / "alice_mask_audit.json"))
@@ -152,7 +157,7 @@ def main() -> int:
         return 1
     definition = load_definition(args.definition or None)
     texts = read_texts(Path(args.texts))
-    manifest = list(csv.DictReader((ROOT / "data" / "herzen-2026" / "manifest.csv").open(encoding="utf-8-sig")))
+    manifest = list(csv.DictReader(Path(args.manifest).open(encoding="utf-8-sig")))
     candidates: list[dict[str, str]] = []
     for row in manifest:
         news_id = row["news_id"]
