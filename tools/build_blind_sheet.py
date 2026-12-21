@@ -37,8 +37,8 @@ def main() -> int:
     )
     parser.add_argument(
         "--template",
-        default=str(ROOT / "annotation" / "v2" / "annotator2_template.csv"),
-        help="шаблон ответов без текстов; его можно коммитить",
+        default=str(ROOT / "cache" / "annotator2_template.csv"),
+        help="локальный шаблон ответов без текстов",
     )
     parser.add_argument("--seed", type=int, default=20261221)
     parser.add_argument(

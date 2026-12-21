@@ -1,12 +1,12 @@
-# v0.2 — слепая вторая разметка
+# v0.2 — слепая вторая разметка (приостановлено)
+
+> **Статус:** работа по issue #1 приостановлена. Шаблон `annotator2_template.csv` удалён из ветки до возобновления; протокол и инструменты сохранены. Проверка качества маски вынесена в отдельную задачу.
 
 Рабочая ветка: `issue-1-blind-annotation`. Задача и критерии готовности —
 в [issue #1](https://github.com/ashmarev/university-ai-agenda-bench/issues/1).
 
 ## Что здесь
 
-- `annotator2_template.csv` — шаблон ответов на 130 core-новостей: только
-  `position`, `news_id`, пустые `label` и `note`. Заголовков и текстов нет.
 - `../../../tools/build_blind_sheet.py` — собирает слепую таблицу с заголовком
   и лидом **локально**, в gitignored `cache/`.
 - `../../../tools/agreement.py` — считает согласие, Cohen's κ и 95% bootstrap
@@ -27,9 +27,9 @@
    текста, обрезанный до 700 знаков. Если лида не хватает, это повод
    поставить `note`, но не открывать полный текст без согласования.
 4. Заполнить `label` (`ai` / `not_ai`) и по желанию `note` в
-   `annotator2_template.csv` **после** генерации таблицы: строки должны идти
+   сгенерированном шаблоне **после** генерации таблицы: строки должны идти
    в том же порядке `position`, что и в слепой таблице.
-5. Не совещаться с первым разметчиком до фикsaции ответов. Raw-файл не
+5. Не совещаться с первым разметчиком до фиксации ответов. Raw-файл не
    переписывать задним числом.
 
 ## Как собрать слепую таблицу
@@ -43,7 +43,7 @@ python tools/build_blind_sheet.py
 
 ```text
 cache/annotation_sheet_v2.csv      # title + lead; НЕ коммитить (чужие тексты)
-annotation/v2/annotator2_template.csv  # только ID; можно коммитить
+cache/annotator2_template.csv      # только ID; локальный шаблон ответов
 ```
 
 Порядок строк одинаковый: `position` — связка между таблицей и шаблоном.
@@ -54,7 +54,7 @@ annotation/v2/annotator2_template.csv  # только ID; можно комми�
 ```bash
 python tools/agreement.py \
   --annotator1 data/herzen-2026/labels_manual.csv \
-  --annotator2 annotation/v2/annotator2_template.csv \
+  --annotator2 cache/annotator2_template.csv \
   --json-out results/agreement.json \
   --disagreements-out annotation/v2/disagreements.csv
 ```
