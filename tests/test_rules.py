@@ -24,6 +24,13 @@ class RulesTest(unittest.TestCase):
         )
         self.assertFalse(relevant)
 
+    def test_english_artificial_token(self):
+        relevant, found = is_ai_relevant(
+            "Artificial general intelligence: a university view", "Текст новости."
+        )
+        self.assertTrue(relevant)
+        self.assertIn("artificial", found)
+
     def test_lead_and_three_terms(self):
         relevant, found = is_ai_relevant(
             "Новости недели",

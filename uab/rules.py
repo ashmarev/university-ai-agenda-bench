@@ -25,6 +25,7 @@ PATTERNS = [
     ("ml", r"(?<![a-z])ml(?![a-z])"),
     ("ai", r"(?<![a-z])ai(?![a-z])"),
     ("artificial intelligence", r"artificial\s+intelligence"),
+    ("artificial", r"(?<![a-z])artificial(?![a-z])"),
     ("deepfake", r"deepfake|дипфейк"),
     ("генератив", r"генератив"),
     ("сгенерирован", r"сгенерирован"),
