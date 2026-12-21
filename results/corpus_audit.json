@@ -1,0 +1,68 @@
+{
+  "snapshot": {
+    "source": "https://herzen.spb.ru/news-events/news/",
+    "published_from": "2026-01-12",
+    "published_to": "2026-12-07",
+    "fetched_at_utc": "2026-12-07T13:14:14+00:00",
+    "rows": 1405,
+    "unique_news_ids": 1405,
+    "ai": 65,
+    "not_ai": 1340,
+    "in_core": 130,
+    "manifest_sha256": "97a9871701080dafef0548f5315c8a452f409eb659d2e0c7f0363a063682b07e",
+    "expected_manifest_sha256": "97a9871701080dafef0548f5315c8a452f409eb659d2e0c7f0363a063682b07e",
+    "checks": {
+      "rows_expected": true,
+      "unique_news_ids": true,
+      "ai_expected": true,
+      "not_ai_expected": true,
+      "core_expected": true,
+      "date_range_expected": true,
+      "url_matches_news_id": true,
+      "text_sha256_present": true,
+      "manifest_sha256_expected": true
+    },
+    "status": "frozen_snapshot"
+  },
+  "live_check": {
+    "checked_at": "2026-12-21T15:16:04+00:00",
+    "source": "https://herzen.spb.ru/news-events/news/",
+    "checked_through_date": "2026-12-07",
+    "pages_scanned": 117,
+    "live_in_scope": 1412,
+    "missing_from_manifest": [],
+    "extra_in_live": [
+      {
+        "news_id": "74174",
+        "published_at": "2026-12-07"
+      },
+      {
+        "news_id": "74176",
+        "published_at": "2026-12-07"
+      },
+      {
+        "news_id": "74177",
+        "published_at": "2026-12-07"
+      },
+      {
+        "news_id": "74422",
+        "published_at": "2026-10-24"
+      },
+      {
+        "news_id": "74425",
+        "published_at": "2026-10-26"
+      },
+      {
+        "news_id": "74428",
+        "published_at": "2026-11-06"
+      },
+      {
+        "news_id": "74471",
+        "published_at": "2026-11-06"
+      }
+    ],
+    "extra_count": 7,
+    "note": "Live listing is checked only through the snapshot date. Extra items are additions/backfills after the frozen snapshot; the 1405-row manifest is not changed by this audit.",
+    "status": "drift_detected"
+  }
+}
