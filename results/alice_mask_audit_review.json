@@ -1,0 +1,20 @@
+{
+  "reviewed_at": "2026-12-21",
+  "review_status": "preliminary",
+  "flags": [
+    {
+      "news_id": "58575",
+      "source_model": "aliceai-llm",
+      "preliminary_verdict": "not_ai",
+      "reason": "учебный VR-кабинет «Киберсапер»; ИИ-повестки нет"
+    },
+    {
+      "news_id": "64398",
+      "source_model": "aliceai-llm-flash",
+      "preliminary_verdict": "not_ai",
+      "reason": "алгоритм и методические рекомендации для учителей труда; не ИИ-повестка"
+    }
+  ],
+  "summary": "Оба flagged-пункта предварительно просмотрены; новых ИИ-новостей вне маски не найдено.",
+  "limitation": "LLM-триаж по заголовку и первым 700 знакам текста не является доказательством полноты; независимый ручной просмотр и holdout остаются обязательными."
+}

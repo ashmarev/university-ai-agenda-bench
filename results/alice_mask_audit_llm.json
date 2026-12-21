@@ -1,0 +1,20 @@
+{
+  "model": "aliceai-llm",
+  "provider": "Yandex AI Studio",
+  "prompt_version": "1",
+  "checked_at": "2026-12-21T15:47:40+00:00",
+  "scope": "новости, не попавшие в core-маску v0.2",
+  "input": "title + first 700 chars of text",
+  "batch_size": 10,
+  "checked": 1235,
+  "eligible": 1235,
+  "errors": [],
+  "flagged_ai": [
+    {
+      "news_id": "58575",
+      "confidence": 0.8
+    }
+  ],
+  "flagged_count": 1,
+  "note": "LLM-триаж, не доказательство полноты. Каждый flagged-пункт требует ручного решения; отсутствие флагов не исключает пропуск."
+}

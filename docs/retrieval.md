@@ -73,3 +73,14 @@ python tools/mask_audit.py \
 - отдельно решить, вводить ли `adjacent`-слой (`чат-бот` и помощники) в публичную выборку или оставить его как справочный;
 - проверка recall маски вынесена в [issue #3](https://github.com/ashmarev/university-ai-agenda-bench/issues/3);
 - не путать эту работу с [issue #1](https://github.com/ashmarev/university-ai-agenda-bench/issues/1): issue #1 приостановлен, это вторая независимая разметка 130 core-строк, а здесь — полнота маски кандидатов.
+
+
+## LLM-триаж по Alice AI
+
+21.12.2026 через Yandex AI Studio были независимо проверены все **1 235** новостей вне core-маски (вход: заголовок + первые 700 знаков текста, temperature 0):
+
+- `aliceai-llm`: проверено 1 235, один флаг — `58575` (VR-кабинет «Киберсапер»), предварительно `not_ai`;
+- `aliceai-llm-flash`: проверено 1 235, один флаг — `64398` (алгоритм для учителей труда), предварительно `not_ai`;
+- подтверждённых ИИ-новостей вне маски модели не нашли.
+
+Это **triаж, а не доказательство**: модели могут пропустить, вход был не полный текст, а заголовок и лид. Отчёты: [`alice_mask_audit_llm.json`](../results/alice_mask_audit_llm.json), [`alice_mask_audit_flash.json`](../results/alice_mask_audit_flash.json), предварительный разбор флагов — [`alice_mask_audit_review.json`](../results/alice_mask_audit_review.json). Для доказательства нужен независимый человеческий просмотр всех 1 235 не-кандидатов (issue #3).
