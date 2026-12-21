@@ -71,4 +71,5 @@ python tools/mask_audit.py \
 - просмотреть 86 неразмеченных кандидатов и заполнить `label`, `review_status` в `mask_candidates.csv`;
 - пересчитать `results/mask_audit.json`: статус должен стать `manual_review_complete`;
 - отдельно решить, вводить ли `adjacent`-слой (`чат-бот` и помощники) в публичную выборку или оставить его как справочный;
-- не путать эту работу с [issue #1](https://github.com/ashmarev/university-ai-agenda-bench/issues/1): issue #1 — вторая независимая разметка 130 core-строк, а здесь — полнота маски кандидатов.
+- проверка recall маски вынесена в [issue #3](https://github.com/ashmarev/university-ai-agenda-bench/issues/3);
+- не путать эту работу с [issue #1](https://github.com/ashmarev/university-ai-agenda-bench/issues/1): issue #1 приостановлен, это вторая независимая разметка 130 core-строк, а здесь — полнота маски кандидатов.
