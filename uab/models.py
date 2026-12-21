@@ -106,7 +106,7 @@ class YandexLLM:
         output = payload.get("output") or []
         raw = ""
         for item in output:
-            for content in item.get("content", []):
+            for content in item.get("content") or []:
                 if content.get("type") == "output_text":
                     raw += content.get("text", "")
         if not raw:

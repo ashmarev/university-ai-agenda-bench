@@ -4,7 +4,7 @@
 - `metrics.md` — человекочитаемая таблица;
 - `mask_audit.json` — аудит маски кандидатов: 170 кандидатов, 65 `ai`, 19 `not_ai`, 86 без решения;
 - `corpus_audit.json` — замороженный корпус 1 405 строк, SHA-256 манифеста и живая сверка 21.12.2026 (1 412, 7 post-snapshot);
-- `alice_mask_audit_llm.json`, `alice_mask_audit_flash.json` — LLM-триаж 1 235 новостей вне маски через Yandex AI Studio;
+- `alice_mask_audit_llm.json`, `alice_mask_audit_flash.json`, `deepseek_mask_audit.json` — LLM-триаж 1 235 новостей вне маски через Yandex AI Studio;
 - `alice_mask_audit_review.json` — предварительный разбор флагов.
 
 Пересчитать офлайн:

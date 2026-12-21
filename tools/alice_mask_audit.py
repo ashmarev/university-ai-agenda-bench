@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""High-recall triage of news outside the mask with Yandex Alice AI LLM.
+"""High-recall triage of news outside the mask with a Yandex AI Studio LLM.
+
+Supported via --model: aliceai-llm, aliceai-llm-flash, deepseek-v4.1-flash, etc.
+The historical filename alice_mask_audit.py is kept for compatibility.
 
 This is an independent LLM screen, not a proof of recall. It only reports items
 that the model thinks are AI-agenda news. Every flagged item still needs a human
@@ -119,7 +122,7 @@ def ask(
     payload = response.json()
     raw = ""
     for item in payload.get("output", []):
-        for content in item.get("content", []):
+        for content in item.get("content") or []:
             if content.get("type") == "output_text":
                 raw += content.get("text", "")
     return parse_results(raw)

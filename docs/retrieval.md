@@ -81,6 +81,9 @@ python tools/mask_audit.py \
 
 - `aliceai-llm`: проверено 1 235, один флаг — `58575` (VR-кабинет «Киберсапер»), предварительно `not_ai`;
 - `aliceai-llm-flash`: проверено 1 235, один флаг — `64398` (алгоритм для учителей труда), предварительно `not_ai`;
+- `deepseek-v4.1-flash` (Yandex AI Studio): проверено 1 235, флагов нет;
 - подтверждённых ИИ-новостей вне маски модели не нашли.
+
+Скрипт `tools/alice_mask_audit.py` поддерживает любую модель Yandex AI Studio через `--model` (историческое имя файла сохранено). Отчёт DeepSeek: [`deepseek_mask_audit.json`](../results/deepseek_mask_audit.json).
 
 Это **triаж, а не доказательство**: модели могут пропустить, вход был не полный текст, а заголовок и лид. Отчёты: [`alice_mask_audit_llm.json`](../results/alice_mask_audit_llm.json), [`alice_mask_audit_flash.json`](../results/alice_mask_audit_flash.json), предварительный разбор флагов — [`alice_mask_audit_review.json`](../results/alice_mask_audit_review.json). Для доказательства нужен независимый человеческий просмотр всех 1 235 не-кандидатов (issue #3).
