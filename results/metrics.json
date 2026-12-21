@@ -9,7 +9,14 @@
     "core_negative": 65,
     "full_positive": 65,
     "full_negative": 1340,
-    "digital_class": "removed; former digital items are binary not_ai negatives"
+    "digital_class": "removed; former digital items are binary not_ai negatives",
+    "labeling": {
+      "annotators": 1,
+      "inter_annotator_agreement": null,
+      "status": "single_annotator_reference",
+      "gold_standard": false,
+      "note": "Метрики показывают согласие с одной ручной разметкой, а не абсолютную точность."
+    }
   },
   "settings": {
     "rules": "deterministic keyword rules (title/lead/body thresholds) from uab/rules.py; recomputed for this release",

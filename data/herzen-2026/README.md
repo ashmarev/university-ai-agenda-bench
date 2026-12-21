@@ -4,7 +4,7 @@
 
 | Файл | Строк | Что внутри |
 |---|---:|---|
-| `labels_manual.csv` | 130 | ручной эталон: `news_id`, `url`, `published_at`, `label`, `label_source`, `label_note` |
+| `labels_manual.csv` | 130 | ручная разметка (single-annotator reference): `news_id`, `url`, `published_at`, `label`, `label_source`, `label_note` |
 | `manifest.csv` | 1 405 | весь корпус: `news_id`, `url`, `published_at`, `label`, `label_source`, `in_core`, `text_sha256` |
 | `predictions.csv` | 1 405 | предвычисленные ответы: `rules`, `embeddings_0_08`, `embedding_score`, `llm`, `llm_confidence` |
 
@@ -22,10 +22,10 @@
 - `manual_ai` — ручная метка `ai`;
 - `manual_negative` — ручная метка `not_ai` (включая бывшие цифровые, прочие и
   подтверждённый шум правил);
-- `assumed_negative` — строка вне ручного эталона; отрицательная метка
+- `assumed_negative` — строка вне ручной разметки; отрицательная метка
   предположительная.
 
-`in_core=1` — новость входит в 130-строчный эталон. `in_core=0` — только в
+`in_core=1` — новость входит в 130-строчную ручную разметку. `in_core=0` — только в
 полный корпус.
 
 ## Хэши и тексты
