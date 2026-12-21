@@ -1,0 +1,37 @@
+{
+  "mask_version": "0.2.0",
+  "decision_date": "2026-12-21",
+  "decision": "accepted_as_working_for_pilot",
+  "decision_scope": "research pilot; not a proof of exhaustive completeness",
+  "corpora": [
+    {
+      "name": "herzen-2026",
+      "role": "development/frozen corpus",
+      "news": 1405,
+      "mask_candidates": 170,
+      "manual_ai_positives": 65,
+      "manual_ai_positives_in_mask": 65,
+      "is_ai_in_mask": "65/65",
+      "candidates_unreviewed": 86,
+      "llm_triage": "Alice/DeepSeek: no confirmed misses (1 false flag per Alice model)"
+    },
+    {
+      "name": "hse-spb-2026",
+      "role": "holdout",
+      "news": 407,
+      "mask_candidates": 153,
+      "manual_ai_positives": 42,
+      "manual_ai_positives_in_mask": 42,
+      "is_ai_in_mask": "52/52",
+      "candidates_unreviewed": 98,
+      "llm_triage": "Alice/DeepSeek: no confirmed misses (5 false Alice flags, 0 DeepSeek flags)"
+    }
+  ],
+  "verdict": "На двух корпусах не найдено подтверждённых новостей ИИ-повестки вне маски v0.2.",
+  "residual_limitations": [
+    "Абсолютная полнота не доказана: полный человеческий просмотр 1 235 (РГПУ) и 254 (HSE-SPB) не-кандидатов не выполнен; LLM-триаж — сигнал, не эталон.",
+    "86 кандидатов РГПУ и 98 кандидатов HSE-SPB внутри маски не имеют ручного решения; precision кандидатов не закрыт.",
+    "Маска v0.2 настраивалась на РГПУ 2026 (in-sample); HSE-SPB использован как holdout, поэтому дальнейшая настройка маски по HSE лишит его holdout-статуса.",
+    "Метки РГПУ — single-annotator reference (issue #1 приостановлен); вторая независимая разметка не завершена."
+  ]
+}

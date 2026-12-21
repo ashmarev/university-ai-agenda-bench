@@ -7,7 +7,8 @@
 - `alice_mask_audit_llm.json`, `alice_mask_audit_flash.json`, `deepseek_mask_audit.json` — LLM-триаж 1 235 новостей вне маски через Yandex AI Studio;
 - `alice_mask_audit_review.json` — предварительный разбор флагов;
 - `hse-spb-mask-audit.json` — holdout-сводка HSE-SPB 2026 (407 новостей, 153 кандидата, 52/52 `is_ai`, 42/42 ручных AI-позитива);
-- `hse-spb-alice-llm.json`, `hse-spb-alice-flash.json`, `hse-spb-deepseek.json` — LLM-триаж 254 не-кандидатов HSE-SPB.
+- `hse-spb-alice-llm.json`, `hse-spb-alice-flash.json`, `hse-spb-deepseek.json` — LLM-триаж 254 не-кандидатов HSE-SPB;
+- `mask_validation.json` — решение 21.12.2026: маска v0.2 принята рабочей для пилота.
 
 Пересчитать офлайн:
 
