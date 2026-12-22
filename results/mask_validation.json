@@ -18,19 +18,19 @@
     {
       "name": "hse-spb-2026",
       "role": "holdout",
-      "news": 407,
-      "mask_candidates": 153,
-      "manual_ai_positives": 42,
-      "manual_ai_positives_in_mask": 42,
+      "news": 399,
+      "mask_candidates": 150,
+      "manual_ai_positives": 40,
+      "manual_ai_positives_in_mask": 40,
       "is_ai_in_mask": "52/52",
-      "candidates_unreviewed": 98,
-      "llm_triage": "Alice/DeepSeek: no confirmed misses (5 false Alice flags, 0 DeepSeek flags)"
+      "candidates_unreviewed": 95,
+      "llm_triage": "Alice/DeepSeek: no confirmed misses (5 union false Alice flags, 0 DeepSeek flags)"
     }
   ],
   "verdict": "На двух корпусах не найдено подтверждённых новостей ИИ-повестки вне маски v0.2.",
   "residual_limitations": [
-    "Абсолютная полнота не доказана: полный человеческий просмотр 1 235 (РГПУ) и 254 (HSE-SPB) не-кандидатов не выполнен; LLM-триаж — сигнал, не эталон.",
-    "86 кандидатов РГПУ и 98 кандидатов HSE-SPB внутри маски не имеют ручного решения; precision кандидатов не закрыт.",
+    "Абсолютная полнота не доказана: полный человеческий просмотр 1 235 (РГПУ) и 249 (HSE-SPB) не-кандидатов не выполнен; LLM-триаж — сигнал, не эталон.",
+    "86 кандидатов РГПУ и 95 кандидатов HSE-SPB внутри маски не имеют ручного решения; precision кандидатов не закрыт.",
     "Маска v0.2 настраивалась на РГПУ 2026 (in-sample); HSE-SPB использован как holdout, поэтому дальнейшая настройка маски по HSE лишит его holdout-статуса.",
     "Метки РГПУ — single-annotator reference (issue #1 приостановлен); вторая независимая разметка не завершена."
   ]

@@ -2,12 +2,12 @@
   "model": "aliceai-llm",
   "provider": "Yandex AI Studio",
   "prompt_version": "1",
-  "checked_at": "2026-12-21T16:23:42+00:00",
+  "checked_at": "2026-12-22T11:08:33+00:00",
   "scope": "новости, не попавшие в core-маску v0.2",
   "input": "title + first 700 chars of text",
   "batch_size": 25,
-  "checked": 254,
-  "eligible": 254,
+  "checked": 249,
+  "eligible": 249,
   "errors": [],
   "flagged_ai": [
     {
@@ -15,18 +15,22 @@
       "confidence": 1.0
     },
     {
-      "news_id": "2234",
+      "news_id": "2265",
+      "confidence": 1.0
+    },
+    {
+      "news_id": "2344",
       "confidence": 0.0
     },
     {
-      "news_id": "2265",
-      "confidence": 1.0
+      "news_id": "2427",
+      "confidence": 0.8
     },
     {
       "news_id": "2514",
       "confidence": 1.0
     }
   ],
-  "flagged_count": 4,
+  "flagged_count": 5,
   "note": "LLM-триаж, не доказательство полноты. Каждый flagged-пункт требует ручного решения; отсутствие флагов не исключает пропуск."
 }

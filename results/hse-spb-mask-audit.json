@@ -1,44 +1,45 @@
 {
   "university": "hse-spb",
   "year": 2026,
+  "cutoff": "2026-12-07",
   "source": "production PostgreSQL (radar)",
-  "checked_at": "2026-12-21T19:20:00+03:00",
+  "checked_at": "2026-12-22T14:10:00+03:00",
   "mask_version": "0.2.0",
-  "events": 407,
-  "mask_candidates": 153,
+  "events": 399,
+  "mask_candidates": 150,
   "mask_candidate_rate": 0.376,
   "is_ai_total": 52,
   "is_ai_in_mask": 52,
   "is_ai_outside_mask": 0,
-  "manual_ai_positive_total": 42,
-  "manual_ai_positive_in_mask": 42,
+  "manual_ai_positive_total": 40,
+  "manual_ai_positive_in_mask": 40,
   "manual_ai_positive_outside_mask": 0,
-  "manual_negative_in_mask": 11,
+  "manual_negative_in_mask": 13,
   "manual_negative_outside_mask": 6,
-  "mask_candidates_unreviewed": 98,
+  "mask_candidates_unreviewed": 95,
   "mask_candidate_labels": {
     "is_ai": 52,
-    "not_ai": 101
+    "not_ai": 98
   },
   "mask_terms": {
-    "искусственный": 119,
-    "ИИ": 90,
-    "нейросети": 65,
+    "искусственный": 116,
+    "ИИ": 89,
+    "нейросети": 64,
     "языковая модель": 30,
     "машинное обучение": 26,
     "генеративный": 15,
     "AI": 9,
     "промпт": 8,
     "сгенерированный": 6,
+    "LLM": 5,
     "датасет": 5,
     "распознавание": 5,
-    "LLM": 5,
     "модели": 4,
     "нейронные сети": 3,
     "ИИ-слово": 3,
     "GPT": 2,
-    "компьютерное зрение": 2,
     "ChatGPT": 2,
+    "компьютерное зрение": 2,
     "GigaChat": 1,
     "нейроморфный": 1,
     "OCR/NLP/RAG": 1,
@@ -46,18 +47,19 @@
   },
   "llm_triage": {
     "aliceai-llm": {
-      "flagged": 4,
-      "checked": 254
+      "checked": 249,
+      "flagged": 5
     },
     "aliceai-llm-flash": {
-      "flagged": 5,
-      "checked": 254
+      "checked": 249,
+      "flagged": 4
     },
     "deepseek-v4.1-flash": {
-      "flagged": 0,
-      "checked": 254
+      "checked": 249,
+      "flagged": 0
     },
-    "note": "Все flags предварительно проверены и не относятся к ИИ-повестке."
+    "note": "LLM-триаж 249 не-кандидатов; все флаги предварительно не ИИ-повестка."
   },
-  "note": "is_ai — текущие системные метки; manual_review — ручные области. Это holdout-проверка маски, маска не менялась."
+  "production_note": "В production на 22.12.2026 есть 419 новостей HSE-SPB 2026; holdout зафиксирован на срезе <= 2026-12-07 (399).",
+  "note": "is_ai — текущие системные метки; manual_review — ручные области. Маска не менялась."
 }
