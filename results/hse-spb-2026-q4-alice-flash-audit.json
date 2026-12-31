@@ -1,0 +1,13 @@
+{
+  "model": "aliceai-llm-flash",
+  "provider": "Yandex AI Studio",
+  "attempted": 133,
+  "covered": 130,
+  "errors": [
+    "2197",
+    "2161",
+    "1610"
+  ],
+  "error_reason": "content_filter",
+  "note": "3 события отклонены content policy; для них предсказание отсутствует; coverage указан в predictions.csv и metrics.json."
+}

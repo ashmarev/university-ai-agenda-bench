@@ -1,0 +1,2014 @@
+{
+  "dataset": "data/2026",
+  "rows": 133,
+  "gold_positive": 29,
+  "errors": [
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2227",
+      "news_id": "2227",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2224",
+      "news_id": "2224",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2224",
+      "news_id": "2224",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2226",
+      "news_id": "2226",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2226",
+      "news_id": "2226",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2226",
+      "news_id": "2226",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2220",
+      "news_id": "2220",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2221",
+      "news_id": "2221",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2221",
+      "news_id": "2221",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2221",
+      "news_id": "2221",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2219",
+      "news_id": "2219",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2217",
+      "news_id": "2217",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2217",
+      "news_id": "2217",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2213",
+      "news_id": "2213",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2213",
+      "news_id": "2213",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2210",
+      "news_id": "2210",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2210",
+      "news_id": "2210",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2208",
+      "news_id": "2208",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2208",
+      "news_id": "2208",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2208",
+      "news_id": "2208",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2208",
+      "news_id": "2208",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2208",
+      "news_id": "2208",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2207",
+      "news_id": "2207",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2204",
+      "news_id": "2204",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2204",
+      "news_id": "2204",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2204",
+      "news_id": "2204",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:16",
+      "news_id": "16",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2203",
+      "news_id": "2203",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2199",
+      "news_id": "2199",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2199",
+      "news_id": "2199",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:29",
+      "news_id": "29",
+      "method": "rules",
+      "model": "rules",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2197",
+      "news_id": "2197",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2197",
+      "news_id": "2197",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2197",
+      "news_id": "2197",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2195",
+      "news_id": "2195",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2195",
+      "news_id": "2195",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2195",
+      "news_id": "2195",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2195",
+      "news_id": "2195",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2195",
+      "news_id": "2195",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2196",
+      "news_id": "2196",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2196",
+      "news_id": "2196",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2196",
+      "news_id": "2196",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2196",
+      "news_id": "2196",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:13",
+      "news_id": "13",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:13",
+      "news_id": "13",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2191",
+      "news_id": "2191",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2190",
+      "news_id": "2190",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2188",
+      "news_id": "2188",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2188",
+      "news_id": "2188",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2184",
+      "news_id": "2184",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2184",
+      "news_id": "2184",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2185",
+      "news_id": "2185",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2181",
+      "news_id": "2181",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2181",
+      "news_id": "2181",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2181",
+      "news_id": "2181",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2181",
+      "news_id": "2181",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2181",
+      "news_id": "2181",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2176",
+      "news_id": "2176",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2176",
+      "news_id": "2176",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2170",
+      "news_id": "2170",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2172",
+      "news_id": "2172",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2172",
+      "news_id": "2172",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2172",
+      "news_id": "2172",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2168",
+      "news_id": "2168",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2168",
+      "news_id": "2168",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2167",
+      "news_id": "2167",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2167",
+      "news_id": "2167",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2167",
+      "news_id": "2167",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2167",
+      "news_id": "2167",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2167",
+      "news_id": "2167",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2161",
+      "news_id": "2161",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:2163",
+      "news_id": "2163",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1615",
+      "news_id": "1615",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1616",
+      "news_id": "1616",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1614",
+      "news_id": "1614",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:1614",
+      "news_id": "1614",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:1614",
+      "news_id": "1614",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:1610",
+      "news_id": "1610",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:1610",
+      "news_id": "1610",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:1610",
+      "news_id": "1610",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:1610",
+      "news_id": "1610",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:1611",
+      "news_id": "1611",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_glm54",
+      "model": "glm-5.4",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:6461",
+      "news_id": "6461",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:46",
+      "news_id": "46",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:46",
+      "news_id": "46",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:1606",
+      "news_id": "1606",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:5351",
+      "news_id": "5351",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:8872",
+      "news_id": "8872",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:8872",
+      "news_id": "8872",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:8872",
+      "news_id": "8872",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:8872",
+      "news_id": "8872",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:8872",
+      "news_id": "8872",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10510",
+      "news_id": "10510",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10510",
+      "news_id": "10510",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10510",
+      "news_id": "10510",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10510",
+      "news_id": "10510",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10510",
+      "news_id": "10510",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10605",
+      "news_id": "10605",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:10605",
+      "news_id": "10605",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:10605",
+      "news_id": "10605",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10602",
+      "news_id": "10602",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10597",
+      "news_id": "10597",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10597",
+      "news_id": "10597",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:10598",
+      "news_id": "10598",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:10598",
+      "news_id": "10598",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:10707",
+      "news_id": "10707",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:10708",
+      "news_id": "10708",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:10709",
+      "news_id": "10709",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:10710",
+      "news_id": "10710",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11355",
+      "news_id": "11355",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11222",
+      "news_id": "11222",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11219",
+      "news_id": "11219",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11219",
+      "news_id": "11219",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11219",
+      "news_id": "11219",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11220",
+      "news_id": "11220",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11220",
+      "news_id": "11220",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:11221",
+      "news_id": "11221",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11221",
+      "news_id": "11221",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm",
+      "model": "yandexgpt-5.1",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm_deepseek",
+      "model": "deepseek-v4.1-flash-1214",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm_alice",
+      "model": "aliceai-llm",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm_alice_flash",
+      "model": "aliceai-llm-flash",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm_qwen36",
+      "model": "qwen3.6-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "llm_qwen4",
+      "model": "qwen4-35b-a3b",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "mask",
+      "model": "mask_v0.3.3",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "mask_v0_2_0",
+      "model": "mask_v0.2.0",
+      "gold": "not_ai",
+      "prediction": "1",
+      "error_type": "FP"
+    },
+    {
+      "event_id": "hse-spb:11218",
+      "news_id": "11218",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11354",
+      "news_id": "11354",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11352",
+      "news_id": "11352",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11353",
+      "news_id": "11353",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11454",
+      "news_id": "11454",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11455",
+      "news_id": "11455",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "not_ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11501",
+      "news_id": "11501",
+      "method": "rules",
+      "model": "rules",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    },
+    {
+      "event_id": "hse-spb:11501",
+      "news_id": "11501",
+      "method": "embeddings_0_08",
+      "model": "embeddings_0.08",
+      "gold": "ai",
+      "prediction": "",
+      "error_type": "UNCOVERED"
+    },
+    {
+      "event_id": "hse-spb:11501",
+      "news_id": "11501",
+      "method": "tfidf_logreg",
+      "model": "tfidf_word12_logreg",
+      "gold": "ai",
+      "prediction": "0",
+      "error_type": "FN"
+    }
+  ]
+}

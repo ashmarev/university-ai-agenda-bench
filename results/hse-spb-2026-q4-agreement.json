@@ -1,0 +1,71 @@
+{
+  "dataset": "data/2026",
+  "rows": 133,
+  "labels": {
+    "ai": 29,
+    "not_ai": 104
+  },
+  "provenance": {
+    "double_blind": 121,
+    "single_human": 12
+  },
+  "double_blind": {
+    "rows": 121,
+    "first_vs_second": {
+      "agreement": 108,
+      "total": 121,
+      "agreement_rate": 0.8926,
+      "cohen_kappa": 0.669,
+      "disagreements": 13,
+      "confusion_matrix": {
+        "both_ai": 18,
+        "both_not_ai": 90,
+        "first_ai_second_not_ai": 3,
+        "first_not_ai_second_ai": 10
+      }
+    },
+    "adjudication": "first_annotator",
+    "final_labels": {
+      "ai": 27,
+      "not_ai": 94
+    },
+    "annotator_vs_final": {
+      "first": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 6,
+        "tn": 94,
+        "precision": 1.0,
+        "recall": 0.778,
+        "f1": 0.875
+      },
+      "second": {
+        "tp": 24,
+        "fp": 4,
+        "fn": 3,
+        "tn": 90,
+        "precision": 0.857,
+        "recall": 0.889,
+        "f1": 0.873
+      }
+    },
+    "adjudication_diagnostics": {
+      "final_differs_from_first": 6,
+      "final_differs_from_second": 7,
+      "adjudicator": "first_annotator"
+    }
+  },
+  "single_human": {
+    "rows": 12,
+    "labels": {
+      "ai": 2,
+      "not_ai": 10
+    }
+  },
+  "notes": [
+    "HSE-SPB 2026 was used in development of radar mask v0.3.3; this split is not an independent holdout for that mask.",
+    "One final label (news_id 8873) was revised after adjudication from ai to not_ai; see label_note.",
+    "News 11501 (2026-12-30) was added after the first snapshot as a single_human row.",
+    "Annotator-vs-final metrics and adjudication diagnostics are descriptive, not independent: the first annotator resolved disagreements and the final label can reflect that adjudication."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": "0.2.0",
+  "updated": "2026-12-22",
+  "description": "High-recall маска кандидатов v0.2.0; архив восстановлен из git-истории radar (923332f^).",
+  "normalization": {
+    "lowercase": true,
+    "yo_to_e": true
+  },
+  "scope": [
+    "title",
+    "text"
+  ],
+  "core": [
+    {
+      "name": "искусственный",
+      "regex": "искусственн"
+    },
+    {
+      "name": "ИИ",
+      "regex": "(?<![а-яa-z])ии(?![а-яa-z])"
+    },
+    {
+      "name": "ИИ-слово",
+      "regex": "(?<![а-яa-z])ии(?=[а-я])"
+    },
+    {
+      "name": "AI",
+      "regex": "(?<![a-z])ai(?![a-z])"
+    },
+    {
+      "name": "artificial",
+      "regex": "(?<![a-z])artificial(?![a-z])"
+    },
+    {
+      "name": "нейросети",
+      "regex": "нейросет"
+    },
+    {
+      "name": "нейронные сети",
+      "regex": "нейронн\\w*\\s+сет"
+    },
+    {
+      "name": "нейроморфный",
+      "regex": "нейроморфн"
+    },
+    {
+      "name": "сгенерированный",
+      "regex": "сгенерирован"
+    },
+    {
+      "name": "GigaChat",
+      "regex": "гигачат|gigachat"
+    },
+    {
+      "name": "генеративный",
+      "regex": "(?<![а-я])генеративн\\w*"
+    },
+    {
+      "name": "GPT",
+      "regex": "(?<![a-z])gpt(?![a-z])"
+    },
+    {
+      "name": "ChatGPT",
+      "regex": "chatgpt"
+    },
+    {
+      "name": "LLM",
+      "regex": "(?<![a-z])llm(?![a-z])"
+    },
+    {
+      "name": "машинное обучение",
+      "regex": "машинн\\w*\\s+обучен|machine\\s+learning"
+    },
+    {
+      "name": "промпт",
+      "regex": "промпт"
+    },
+    {
+      "name": "дипфейк",
+      "regex": "дипфейк|deepfake"
+    },
+    {
+      "name": "компьютерное зрение",
+      "regex": "компьютерн\\w*\\s+зрен"
+    },
+    {
+      "name": "распознавание",
+      "regex": "распознаван"
+    },
+    {
+      "name": "датасет",
+      "regex": "датасет"
+    },
+    {
+      "name": "трансформер",
+      "regex": "трансформер"
+    },
+    {
+      "name": "языковая модель",
+      "regex": "языков\\w*\\s+модел"
+    },
+    {
+      "name": "OCR/NLP/RAG",
+      "regex": "(?<![a-z])(ocr|nlp|rag)(?![a-z])"
+    },
+    {
+      "name": "модели",
+      "regex": "deepseek|qwen|yandexgpt|kandinsky|кандинск|stable\\s+diffusion|midjourney|(?<![a-z])sora(?![a-z])"
+    },
+    {
+      "name": "нейромодернизм",
+      "regex": "нейромодернизм"
+    }
+  ]
+}

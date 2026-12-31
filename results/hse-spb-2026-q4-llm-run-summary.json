@@ -1,0 +1,415 @@
+{
+  "dataset": "data/2026",
+  "runs": 2,
+  "canonical_run": 1,
+  "pricing_note": "Cost estimates use public per-million-token prices; actual provider billing was not queried. Cached-token discounts are not applied.",
+  "models": {
+    "llm": {
+      "model": "yandexgpt-5.1",
+      "snapshot": "yandexgpt-5.1",
+      "runs": {
+        "1": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 12,
+          "fn": 0,
+          "precision": 0.692,
+          "recall": 1.0,
+          "f1": 0.818,
+          "tokens": {
+            "input_tokens": 141831,
+            "output_tokens": 5374,
+            "reasoning_tokens": 0,
+            "total_tokens": 147205
+          },
+          "cost_estimate_rub": 117.76,
+          "errors": 3
+        },
+        "2": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 12,
+          "fn": 0,
+          "precision": 0.692,
+          "recall": 1.0,
+          "f1": 0.818,
+          "tokens": {
+            "input_tokens": 141831,
+            "output_tokens": 5347,
+            "reasoning_tokens": 0,
+            "total_tokens": 147178
+          },
+          "cost_estimate_rub": 117.74,
+          "errors": 3
+        }
+      },
+      "run_agreement": {
+        "common_events": 130,
+        "agree": 130,
+        "disagree": 0
+      },
+      "tokens_total": {
+        "input_tokens": 283662,
+        "output_tokens": 10721,
+        "reasoning_tokens": 0,
+        "total_tokens": 294383
+      },
+      "cost_estimate_rub": 235.5,
+      "pricing": {
+        "input": 800.0,
+        "output": 800.0,
+        "source": "https://ai-agentura.ru/llm-prices/russian/",
+        "checked": "2026-11-24"
+      }
+    },
+    "llm_deepseek": {
+      "model": "deepseek-v4.1-flash-1214",
+      "snapshot": "deepseek-v4.1-flash-1214",
+      "runs": {
+        "1": {
+          "coverage": 133,
+          "tp": 26,
+          "fp": 7,
+          "fn": 3,
+          "precision": 0.788,
+          "recall": 0.897,
+          "f1": 0.839,
+          "tokens": {
+            "input_tokens": 210610,
+            "output_tokens": 25072,
+            "reasoning_tokens": 20794,
+            "total_tokens": 235682
+          },
+          "cost_estimate_rub": 34.96,
+          "errors": 0
+        },
+        "2": {
+          "coverage": 133,
+          "tp": 26,
+          "fp": 6,
+          "fn": 3,
+          "precision": 0.812,
+          "recall": 0.897,
+          "f1": 0.852,
+          "tokens": {
+            "input_tokens": 210610,
+            "output_tokens": 24871,
+            "reasoning_tokens": 20623,
+            "total_tokens": 235481
+          },
+          "cost_estimate_rub": 34.87,
+          "errors": 0
+        }
+      },
+      "run_agreement": {
+        "common_events": 133,
+        "agree": 132,
+        "disagree": 1
+      },
+      "tokens_total": {
+        "input_tokens": 421220,
+        "output_tokens": 49943,
+        "reasoning_tokens": 41417,
+        "total_tokens": 471163
+      },
+      "cost_estimate_rub": 69.83,
+      "pricing": {
+        "input": 112.24,
+        "output": 451.4,
+        "source": "https://mws.ru/docs/cloud-platform/gpt/general/pricing.html",
+        "checked": "2026-10-21"
+      }
+    },
+    "llm_alice": {
+      "model": "aliceai-llm",
+      "snapshot": "aliceai-llm",
+      "runs": {
+        "1": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 19,
+          "fn": 0,
+          "precision": 0.587,
+          "recall": 1.0,
+          "f1": 0.74,
+          "tokens": {
+            "input_tokens": 141961,
+            "output_tokens": 6948,
+            "reasoning_tokens": 0,
+            "total_tokens": 148909
+          },
+          "cost_estimate_rub": 79.32,
+          "errors": 3
+        },
+        "2": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 19,
+          "fn": 0,
+          "precision": 0.587,
+          "recall": 1.0,
+          "f1": 0.74,
+          "tokens": {
+            "input_tokens": 141961,
+            "output_tokens": 6977,
+            "reasoning_tokens": 0,
+            "total_tokens": 148938
+          },
+          "cost_estimate_rub": 79.35,
+          "errors": 3
+        }
+      },
+      "run_agreement": {
+        "common_events": 130,
+        "agree": 130,
+        "disagree": 0
+      },
+      "tokens_total": {
+        "input_tokens": 283922,
+        "output_tokens": 13925,
+        "reasoning_tokens": 0,
+        "total_tokens": 297847
+      },
+      "cost_estimate_rub": 158.67,
+      "pricing": {
+        "input": 500.0,
+        "output": 1200.0,
+        "source": "https://ai-agentura.ru/llm-prices/russian/",
+        "checked": "2026-11-24"
+      }
+    },
+    "llm_alice_flash": {
+      "model": "aliceai-llm-flash",
+      "snapshot": "aliceai-llm-flash",
+      "runs": {
+        "1": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 19,
+          "fn": 0,
+          "precision": 0.587,
+          "recall": 1.0,
+          "f1": 0.74,
+          "tokens": {
+            "input_tokens": 141961,
+            "output_tokens": 7014,
+            "reasoning_tokens": 0,
+            "total_tokens": 148975
+          },
+          "cost_estimate_rub": 15.6,
+          "errors": 3
+        },
+        "2": {
+          "coverage": 130,
+          "tp": 27,
+          "fp": 19,
+          "fn": 0,
+          "precision": 0.587,
+          "recall": 1.0,
+          "f1": 0.74,
+          "tokens": {
+            "input_tokens": 141961,
+            "output_tokens": 7015,
+            "reasoning_tokens": 0,
+            "total_tokens": 148976
+          },
+          "cost_estimate_rub": 15.6,
+          "errors": 3
+        }
+      },
+      "run_agreement": {
+        "common_events": 130,
+        "agree": 130,
+        "disagree": 0
+      },
+      "tokens_total": {
+        "input_tokens": 283922,
+        "output_tokens": 14029,
+        "reasoning_tokens": 0,
+        "total_tokens": 297951
+      },
+      "cost_estimate_rub": 31.2,
+      "pricing": {
+        "input": 100.0,
+        "output": 200.0,
+        "source": "https://ai-agentura.ru/llm-prices/russian/",
+        "checked": "2026-11-24"
+      }
+    },
+    "llm_glm54": {
+      "model": "glm-5.4",
+      "snapshot": "glm-5.4",
+      "runs": {
+        "1": {
+          "coverage": 131,
+          "tp": 25,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.893,
+          "recall": 0.862,
+          "f1": 0.877,
+          "tokens": {
+            "input_tokens": 185985,
+            "output_tokens": 58530,
+            "reasoning_tokens": 50598,
+            "total_tokens": 244515
+          },
+          "cost_estimate_rub": 181.83,
+          "errors": 2
+        },
+        "2": {
+          "coverage": 123,
+          "tp": 22,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.88,
+          "recall": 0.88,
+          "f1": 0.88,
+          "tokens": {
+            "input_tokens": 174385,
+            "output_tokens": 49388,
+            "reasoning_tokens": 42163,
+            "total_tokens": 223773
+          },
+          "cost_estimate_rub": 163.9,
+          "errors": 10
+        }
+      },
+      "run_agreement": {
+        "common_events": 123,
+        "agree": 122,
+        "disagree": 1
+      },
+      "tokens_total": {
+        "input_tokens": 360370,
+        "output_tokens": 107918,
+        "reasoning_tokens": 92761,
+        "total_tokens": 468288
+      },
+      "cost_estimate_rub": 345.73,
+      "pricing": {
+        "input": 600.0,
+        "output": 1200.0,
+        "source": "https://ai-agentura.ru/llm-prices/russian/",
+        "checked": "2026-11-24"
+      }
+    },
+    "llm_qwen36": {
+      "model": "qwen3.6-35b-a3b",
+      "snapshot": "qwen3.6-35b-a3b",
+      "runs": {
+        "1": {
+          "coverage": 133,
+          "tp": 28,
+          "fp": 17,
+          "fn": 1,
+          "precision": 0.622,
+          "recall": 0.966,
+          "f1": 0.757,
+          "tokens": {
+            "input_tokens": 183135,
+            "output_tokens": 5530,
+            "reasoning_tokens": 0,
+            "total_tokens": 188665
+          },
+          "cost_estimate_rub": 14.52,
+          "errors": 0
+        },
+        "2": {
+          "coverage": 133,
+          "tp": 29,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.63,
+          "recall": 1.0,
+          "f1": 0.773,
+          "tokens": {
+            "input_tokens": 183135,
+            "output_tokens": 5480,
+            "reasoning_tokens": 0,
+            "total_tokens": 188615
+          },
+          "cost_estimate_rub": 14.51,
+          "errors": 0
+        }
+      },
+      "run_agreement": {
+        "common_events": 133,
+        "agree": 132,
+        "disagree": 1
+      },
+      "tokens_total": {
+        "input_tokens": 366270,
+        "output_tokens": 11010,
+        "reasoning_tokens": 0,
+        "total_tokens": 377280
+      },
+      "cost_estimate_rub": 29.03,
+      "pricing": {
+        "input": 70.76,
+        "output": 283.04,
+        "source": "https://mws.ru/docs/cloud-platform/gpt/general/pricing.html",
+        "checked": "2026-10-21"
+      }
+    },
+    "llm_qwen4": {
+      "model": "qwen4-35b-a3b",
+      "snapshot": "qwen4-35b-a3b",
+      "runs": {
+        "1": {
+          "coverage": 133,
+          "tp": 26,
+          "fp": 7,
+          "fn": 3,
+          "precision": 0.788,
+          "recall": 0.897,
+          "f1": 0.839,
+          "tokens": {
+            "input_tokens": 184462,
+            "output_tokens": 5889,
+            "reasoning_tokens": 0,
+            "total_tokens": 190351
+          },
+          "cost_estimate_rub": 14.72,
+          "errors": 0
+        },
+        "2": {
+          "coverage": 133,
+          "tp": 26,
+          "fp": 8,
+          "fn": 3,
+          "precision": 0.765,
+          "recall": 0.897,
+          "f1": 0.825,
+          "tokens": {
+            "input_tokens": 184462,
+            "output_tokens": 6044,
+            "reasoning_tokens": 0,
+            "total_tokens": 190506
+          },
+          "cost_estimate_rub": 14.76,
+          "errors": 0
+        }
+      },
+      "run_agreement": {
+        "common_events": 133,
+        "agree": 132,
+        "disagree": 1
+      },
+      "tokens_total": {
+        "input_tokens": 368924,
+        "output_tokens": 11933,
+        "reasoning_tokens": 0,
+        "total_tokens": 380857
+      },
+      "cost_estimate_rub": 29.48,
+      "pricing": {
+        "input": 70.76,
+        "output": 283.04,
+        "source": "https://mws.ru/docs/cloud-platform/gpt/general/pricing.html",
+        "checked": "2026-10-21"
+      }
+    }
+  },
+  "total_cost_estimate_rub": 899.44
+}
