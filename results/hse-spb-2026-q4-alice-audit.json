@@ -9,5 +9,5 @@
     "1610"
   ],
   "error_reason": "content_filter",
-  "note": "3 события отклонены content policy; для них предсказание отсутствует; coverage указан в predictions.csv и metrics.json."
+  "note": "3 content-filter errors; prediction absent; coverage recorded in predictions.csv and metrics.json."
 }

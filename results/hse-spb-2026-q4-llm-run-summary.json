@@ -11,50 +11,50 @@
         "1": {
           "coverage": 130,
           "tp": 27,
-          "fp": 12,
+          "fp": 8,
           "fn": 0,
-          "precision": 0.692,
+          "precision": 0.771,
           "recall": 1.0,
-          "f1": 0.818,
+          "f1": 0.871,
           "tokens": {
-            "input_tokens": 141831,
-            "output_tokens": 5374,
+            "input_tokens": 133641,
+            "output_tokens": 5410,
             "reasoning_tokens": 0,
-            "total_tokens": 147205
+            "total_tokens": 139051
           },
-          "cost_estimate_rub": 117.76,
+          "cost_estimate_rub": 111.24,
           "errors": 3
         },
         "2": {
           "coverage": 130,
           "tp": 27,
-          "fp": 12,
+          "fp": 7,
           "fn": 0,
-          "precision": 0.692,
+          "precision": 0.794,
           "recall": 1.0,
-          "f1": 0.818,
+          "f1": 0.885,
           "tokens": {
-            "input_tokens": 141831,
-            "output_tokens": 5347,
+            "input_tokens": 133641,
+            "output_tokens": 5410,
             "reasoning_tokens": 0,
-            "total_tokens": 147178
+            "total_tokens": 139051
           },
-          "cost_estimate_rub": 117.74,
+          "cost_estimate_rub": 111.24,
           "errors": 3
         }
       },
       "run_agreement": {
         "common_events": 130,
-        "agree": 130,
-        "disagree": 0
+        "agree": 129,
+        "disagree": 1
       },
       "tokens_total": {
-        "input_tokens": 283662,
-        "output_tokens": 10721,
+        "input_tokens": 267282,
+        "output_tokens": 10820,
         "reasoning_tokens": 0,
-        "total_tokens": 294383
+        "total_tokens": 278102
       },
-      "cost_estimate_rub": 235.5,
+      "cost_estimate_rub": 222.48,
       "pricing": {
         "input": 800.0,
         "output": 800.0,
@@ -68,36 +68,36 @@
       "runs": {
         "1": {
           "coverage": 133,
-          "tp": 26,
-          "fp": 7,
-          "fn": 3,
-          "precision": 0.788,
-          "recall": 0.897,
-          "f1": 0.839,
+          "tp": 19,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.655,
+          "f1": 0.792,
           "tokens": {
-            "input_tokens": 210610,
-            "output_tokens": 25072,
-            "reasoning_tokens": 20794,
-            "total_tokens": 235682
+            "input_tokens": 200103,
+            "output_tokens": 19672,
+            "reasoning_tokens": 15057,
+            "total_tokens": 219775
           },
-          "cost_estimate_rub": 34.96,
+          "cost_estimate_rub": 31.34,
           "errors": 0
         },
         "2": {
           "coverage": 133,
-          "tp": 26,
-          "fp": 6,
-          "fn": 3,
-          "precision": 0.812,
-          "recall": 0.897,
-          "f1": 0.852,
+          "tp": 18,
+          "fp": 0,
+          "fn": 11,
+          "precision": 1.0,
+          "recall": 0.621,
+          "f1": 0.766,
           "tokens": {
-            "input_tokens": 210610,
-            "output_tokens": 24871,
-            "reasoning_tokens": 20623,
-            "total_tokens": 235481
+            "input_tokens": 200103,
+            "output_tokens": 19343,
+            "reasoning_tokens": 14808,
+            "total_tokens": 219446
           },
-          "cost_estimate_rub": 34.87,
+          "cost_estimate_rub": 31.19,
           "errors": 0
         }
       },
@@ -107,12 +107,12 @@
         "disagree": 1
       },
       "tokens_total": {
-        "input_tokens": 421220,
-        "output_tokens": 49943,
-        "reasoning_tokens": 41417,
-        "total_tokens": 471163
+        "input_tokens": 400206,
+        "output_tokens": 39015,
+        "reasoning_tokens": 29865,
+        "total_tokens": 439221
       },
-      "cost_estimate_rub": 69.83,
+      "cost_estimate_rub": 62.53,
       "pricing": {
         "input": 112.24,
         "output": 451.4,
@@ -127,35 +127,35 @@
         "1": {
           "coverage": 130,
           "tp": 27,
-          "fp": 19,
+          "fp": 16,
           "fn": 0,
-          "precision": 0.587,
+          "precision": 0.628,
           "recall": 1.0,
-          "f1": 0.74,
+          "f1": 0.771,
           "tokens": {
-            "input_tokens": 141961,
-            "output_tokens": 6948,
+            "input_tokens": 133771,
+            "output_tokens": 7763,
             "reasoning_tokens": 0,
-            "total_tokens": 148909
+            "total_tokens": 141534
           },
-          "cost_estimate_rub": 79.32,
+          "cost_estimate_rub": 76.2,
           "errors": 3
         },
         "2": {
           "coverage": 130,
           "tp": 27,
-          "fp": 19,
+          "fp": 16,
           "fn": 0,
-          "precision": 0.587,
+          "precision": 0.628,
           "recall": 1.0,
-          "f1": 0.74,
+          "f1": 0.771,
           "tokens": {
-            "input_tokens": 141961,
-            "output_tokens": 6977,
+            "input_tokens": 133771,
+            "output_tokens": 7764,
             "reasoning_tokens": 0,
-            "total_tokens": 148938
+            "total_tokens": 141535
           },
-          "cost_estimate_rub": 79.35,
+          "cost_estimate_rub": 76.2,
           "errors": 3
         }
       },
@@ -165,12 +165,12 @@
         "disagree": 0
       },
       "tokens_total": {
-        "input_tokens": 283922,
-        "output_tokens": 13925,
+        "input_tokens": 267542,
+        "output_tokens": 15527,
         "reasoning_tokens": 0,
-        "total_tokens": 297847
+        "total_tokens": 283069
       },
-      "cost_estimate_rub": 158.67,
+      "cost_estimate_rub": 152.4,
       "pricing": {
         "input": 500.0,
         "output": 1200.0,
@@ -185,35 +185,35 @@
         "1": {
           "coverage": 130,
           "tp": 27,
-          "fp": 19,
+          "fp": 16,
           "fn": 0,
-          "precision": 0.587,
+          "precision": 0.628,
           "recall": 1.0,
-          "f1": 0.74,
+          "f1": 0.771,
           "tokens": {
-            "input_tokens": 141961,
-            "output_tokens": 7014,
+            "input_tokens": 133771,
+            "output_tokens": 7813,
             "reasoning_tokens": 0,
-            "total_tokens": 148975
+            "total_tokens": 141584
           },
-          "cost_estimate_rub": 15.6,
+          "cost_estimate_rub": 14.94,
           "errors": 3
         },
         "2": {
           "coverage": 130,
           "tp": 27,
-          "fp": 19,
+          "fp": 16,
           "fn": 0,
-          "precision": 0.587,
+          "precision": 0.628,
           "recall": 1.0,
-          "f1": 0.74,
+          "f1": 0.771,
           "tokens": {
-            "input_tokens": 141961,
-            "output_tokens": 7015,
+            "input_tokens": 133771,
+            "output_tokens": 8023,
             "reasoning_tokens": 0,
-            "total_tokens": 148976
+            "total_tokens": 141794
           },
-          "cost_estimate_rub": 15.6,
+          "cost_estimate_rub": 14.98,
           "errors": 3
         }
       },
@@ -223,12 +223,12 @@
         "disagree": 0
       },
       "tokens_total": {
-        "input_tokens": 283922,
-        "output_tokens": 14029,
+        "input_tokens": 267542,
+        "output_tokens": 15836,
         "reasoning_tokens": 0,
-        "total_tokens": 297951
+        "total_tokens": 283378
       },
-      "cost_estimate_rub": 31.2,
+      "cost_estimate_rub": 29.92,
       "pricing": {
         "input": 100.0,
         "output": 200.0,
@@ -241,52 +241,52 @@
       "snapshot": "glm-5.4",
       "runs": {
         "1": {
-          "coverage": 131,
-          "tp": 25,
-          "fp": 3,
-          "fn": 4,
-          "precision": 0.893,
-          "recall": 0.862,
-          "f1": 0.877,
+          "coverage": 133,
+          "tp": 19,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.655,
+          "f1": 0.792,
           "tokens": {
-            "input_tokens": 185985,
-            "output_tokens": 58530,
-            "reasoning_tokens": 50598,
-            "total_tokens": 244515
+            "input_tokens": 177570,
+            "output_tokens": 36954,
+            "reasoning_tokens": 32120,
+            "total_tokens": 214524
           },
-          "cost_estimate_rub": 181.83,
-          "errors": 2
+          "cost_estimate_rub": 150.89,
+          "errors": 0
         },
         "2": {
-          "coverage": 123,
-          "tp": 22,
-          "fp": 3,
-          "fn": 3,
-          "precision": 0.88,
-          "recall": 0.88,
-          "f1": 0.88,
+          "coverage": 133,
+          "tp": 18,
+          "fp": 0,
+          "fn": 11,
+          "precision": 1.0,
+          "recall": 0.621,
+          "f1": 0.766,
           "tokens": {
-            "input_tokens": 174385,
-            "output_tokens": 49388,
-            "reasoning_tokens": 42163,
-            "total_tokens": 223773
+            "input_tokens": 177570,
+            "output_tokens": 36869,
+            "reasoning_tokens": 31971,
+            "total_tokens": 214439
           },
-          "cost_estimate_rub": 163.9,
-          "errors": 10
+          "cost_estimate_rub": 150.78,
+          "errors": 0
         }
       },
       "run_agreement": {
-        "common_events": 123,
-        "agree": 122,
+        "common_events": 133,
+        "agree": 132,
         "disagree": 1
       },
       "tokens_total": {
-        "input_tokens": 360370,
-        "output_tokens": 107918,
-        "reasoning_tokens": 92761,
-        "total_tokens": 468288
+        "input_tokens": 355140,
+        "output_tokens": 73823,
+        "reasoning_tokens": 64091,
+        "total_tokens": 428963
       },
-      "cost_estimate_rub": 345.73,
+      "cost_estimate_rub": 301.67,
       "pricing": {
         "input": 600.0,
         "output": 1200.0,
@@ -300,36 +300,36 @@
       "runs": {
         "1": {
           "coverage": 133,
-          "tp": 28,
-          "fp": 17,
-          "fn": 1,
-          "precision": 0.622,
-          "recall": 0.966,
-          "f1": 0.757,
+          "tp": 27,
+          "fp": 9,
+          "fn": 2,
+          "precision": 0.75,
+          "recall": 0.931,
+          "f1": 0.831,
           "tokens": {
-            "input_tokens": 183135,
-            "output_tokens": 5530,
+            "input_tokens": 171564,
+            "output_tokens": 5362,
             "reasoning_tokens": 0,
-            "total_tokens": 188665
+            "total_tokens": 176926
           },
-          "cost_estimate_rub": 14.52,
+          "cost_estimate_rub": 13.66,
           "errors": 0
         },
         "2": {
           "coverage": 133,
-          "tp": 29,
-          "fp": 17,
-          "fn": 0,
-          "precision": 0.63,
-          "recall": 1.0,
-          "f1": 0.773,
+          "tp": 26,
+          "fp": 9,
+          "fn": 3,
+          "precision": 0.743,
+          "recall": 0.897,
+          "f1": 0.812,
           "tokens": {
-            "input_tokens": 183135,
-            "output_tokens": 5480,
+            "input_tokens": 171564,
+            "output_tokens": 5282,
             "reasoning_tokens": 0,
-            "total_tokens": 188615
+            "total_tokens": 176846
           },
-          "cost_estimate_rub": 14.51,
+          "cost_estimate_rub": 13.63,
           "errors": 0
         }
       },
@@ -339,12 +339,12 @@
         "disagree": 1
       },
       "tokens_total": {
-        "input_tokens": 366270,
-        "output_tokens": 11010,
+        "input_tokens": 343128,
+        "output_tokens": 10644,
         "reasoning_tokens": 0,
-        "total_tokens": 377280
+        "total_tokens": 353772
       },
-      "cost_estimate_rub": 29.03,
+      "cost_estimate_rub": 27.29,
       "pricing": {
         "input": 70.76,
         "output": 283.04,
@@ -358,51 +358,51 @@
       "runs": {
         "1": {
           "coverage": 133,
-          "tp": 26,
-          "fp": 7,
-          "fn": 3,
-          "precision": 0.788,
-          "recall": 0.897,
-          "f1": 0.839,
+          "tp": 19,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.655,
+          "f1": 0.792,
           "tokens": {
-            "input_tokens": 184462,
-            "output_tokens": 5889,
+            "input_tokens": 172891,
+            "output_tokens": 5127,
             "reasoning_tokens": 0,
-            "total_tokens": 190351
+            "total_tokens": 178018
           },
-          "cost_estimate_rub": 14.72,
+          "cost_estimate_rub": 13.68,
           "errors": 0
         },
         "2": {
           "coverage": 133,
-          "tp": 26,
-          "fp": 8,
-          "fn": 3,
-          "precision": 0.765,
-          "recall": 0.897,
-          "f1": 0.825,
+          "tp": 19,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.655,
+          "f1": 0.792,
           "tokens": {
-            "input_tokens": 184462,
-            "output_tokens": 6044,
+            "input_tokens": 172891,
+            "output_tokens": 5139,
             "reasoning_tokens": 0,
-            "total_tokens": 190506
+            "total_tokens": 178030
           },
-          "cost_estimate_rub": 14.76,
+          "cost_estimate_rub": 13.69,
           "errors": 0
         }
       },
       "run_agreement": {
         "common_events": 133,
-        "agree": 132,
-        "disagree": 1
+        "agree": 133,
+        "disagree": 0
       },
       "tokens_total": {
-        "input_tokens": 368924,
-        "output_tokens": 11933,
+        "input_tokens": 345782,
+        "output_tokens": 10266,
         "reasoning_tokens": 0,
-        "total_tokens": 380857
+        "total_tokens": 356048
       },
-      "cost_estimate_rub": 29.48,
+      "cost_estimate_rub": 27.37,
       "pricing": {
         "input": 70.76,
         "output": 283.04,
@@ -411,5 +411,5 @@
       }
     }
   },
-  "total_cost_estimate_rub": 899.44
+  "total_cost_estimate_rub": 823.66
 }

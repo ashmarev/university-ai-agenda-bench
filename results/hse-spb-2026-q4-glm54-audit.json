@@ -2,11 +2,8 @@
   "model": "glm-5.4",
   "provider": "Yandex AI Studio",
   "attempted": 133,
-  "covered": 131,
-  "errors": [
-    "2163",
-    "1611"
-  ],
-  "note": "На 2163 и 1611 модель не вернула output_text при max_output_tokens=1500 (reasoning_tokens=1500); покрытие 131/133.",
-  "error_reason": "empty_output_at_max_output_tokens"
+  "covered": 133,
+  "errors": [],
+  "error_reason": "none",
+  "note": "133/133 covered; empty output at max_output_tokens=1500 absent in this run."
 }
