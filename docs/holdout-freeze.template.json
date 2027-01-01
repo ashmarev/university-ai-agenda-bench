@@ -1,0 +1,14 @@
+{
+  "freeze_id": "",
+  "date_utc": "",
+  "commit_sha": "",
+  "dataset_version": "",
+  "dataset_sha256": "",
+  "mask_version": "",
+  "mask_sha256": "",
+  "prompt_version": "",
+  "prompt_sha256": "",
+  "protocol_sha256": "",
+  "test_corpus": "",
+  "signer": ""
+}

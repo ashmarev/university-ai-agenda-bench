@@ -14,9 +14,23 @@ class MetricsTest(unittest.TestCase):
         self.assertEqual(report["tn"], 1)
         self.assertEqual(report["coverage"], 4)
         self.assertEqual(report["gold_total"], 5)
+        self.assertEqual(report["gold_positive"], 2)
+        self.assertEqual(report["covered_positive"], 2)
+        self.assertEqual(report["uncovered"], 1)
+        self.assertEqual(report["uncovered_positive"], 0)
+        self.assertEqual(report["strict_recall"], 0.5)
         self.assertEqual(report["precision"], 0.5)
         self.assertEqual(report["recall"], 0.5)
         self.assertEqual(report["f1"], 0.5)
+
+    def test_strict_recall_counts_uncovered_positive(self):
+        gold = {"1": True, "2": True}
+        predictions = {"1": True}
+        report = binary_report(predictions, gold, "demo")
+        self.assertEqual(report["recall"], 1.0)
+        self.assertEqual(report["strict_recall"], 0.5)
+        self.assertEqual(report["uncovered"], 1)
+        self.assertEqual(report["uncovered_positive"], 1)
 
     def test_wilson_interval(self):
         lower, upper = wilson_interval(29, 29)

@@ -23,7 +23,22 @@ def read_csv(path: str | Path) -> list[dict[str, str]]:
 
 def load_manifest(path: str | Path | None = None) -> list[dict[str, str]]:
     """Load the yearly event table (currently stage-1 HSE SPb Q4)."""
-    return read_csv(path or MANIFEST_PATH)
+    rows = read_csv(path or MANIFEST_PATH)
+    seen_event: set[str] = set()
+    seen_news: set[str] = set()
+    for row in rows:
+        event_id = str(row.get("event_id", "")).strip()
+        news_id = str(row.get("news_id", "")).strip()
+        if not event_id or not news_id:
+            raise ValueError("manifest row without event_id or news_id")
+        if event_id in seen_event or news_id in seen_news:
+            raise ValueError(f"duplicate event_id/news_id in manifest: {event_id}/{news_id}")
+        seen_event.add(event_id)
+        seen_news.add(news_id)
+        label = str(row.get("label", "")).strip()
+        if label not in ("ai", "not_ai"):
+            raise ValueError(f"invalid gold label for {news_id}: {label!r}")
+    return rows
 
 
 def load_events(path: str | Path | None = None) -> list[dict[str, str]]:
@@ -36,7 +51,10 @@ def load_labels(path: str | Path | None = None) -> list[dict[str, str]]:
 
 def load_predictions_long(path: str | Path | None = None) -> list[dict[str, str]]:
     """Load the long-format prediction table."""
-    return read_csv(path or PREDICTIONS_PATH)
+    rows = read_csv(path or PREDICTIONS_PATH)
+    if rows and "method" in rows[0]:
+        _validate_prediction_rows(rows, load_manifest())
+    return rows
 
 
 def load_predictions(path: str | Path | None = None) -> list[dict[str, str]]:
@@ -51,6 +69,7 @@ def load_predictions(path: str | Path | None = None) -> list[dict[str, str]]:
     if not rows or "method" not in rows[0]:
         return rows
     events = load_manifest()
+    _validate_prediction_rows(rows, events)
     event_to_news = {row["event_id"]: row["news_id"] for row in events}
     by_news: dict[str, dict[str, str]] = {}
     result: list[dict[str, str]] = []
@@ -59,9 +78,7 @@ def load_predictions(path: str | Path | None = None) -> list[dict[str, str]]:
         by_news[event["news_id"]] = row
         result.append(row)
     for prediction in rows:
-        news_id = event_to_news.get(prediction.get("event_id", ""))
-        if news_id is None:
-            continue
+        news_id = event_to_news[prediction["event_id"]]
         row = by_news[news_id]
         method = prediction.get("method", "")
         value = str(prediction.get("prediction", "")).strip()
@@ -91,13 +108,40 @@ def select_split(
     raise ValueError("split must be 'core' or 'full'")
 
 
+def _validate_prediction_rows(
+    rows: Iterable[dict[str, str]], events: Iterable[dict[str, str]]
+) -> None:
+    known = {row["event_id"] for row in events}
+    seen: set[tuple[str, str]] = set()
+    for row in rows:
+        event_id = str(row.get("event_id", "")).strip()
+        method = str(row.get("method", "")).strip()
+        if not event_id:
+            raise ValueError("prediction row without event_id")
+        if event_id not in known:
+            raise ValueError(f"unknown event_id in predictions: {event_id}")
+        if not method:
+            raise ValueError(f"prediction row without method for {event_id}")
+        key = (event_id, method)
+        if key in seen:
+            raise ValueError(f"duplicate prediction for {event_id} / {method}")
+        seen.add(key)
+        value = str(row.get("prediction", "")).strip()
+        if value not in ("", "0", "1", "true", "false"):
+            raise ValueError(f"invalid prediction for {event_id}/{method}: {value!r}")
+
+
 def gold_from_manifest(rows: Iterable[dict[str, str]]) -> dict[str, bool]:
-    """Binary gold: ``ai`` is positive, everything else is ``not_ai``."""
-    return {
-        row["news_id"]: row["label"].strip() == "ai"
-        for row in rows
-        if row.get("news_id")
-    }
+    """Binary gold: only ``ai`` and ``not_ai`` are accepted."""
+    result: dict[str, bool] = {}
+    for row in rows:
+        if not row.get("news_id"):
+            continue
+        label = str(row.get("label", "")).strip()
+        if label not in ("ai", "not_ai"):
+            raise ValueError(f"invalid gold label for {row['news_id']}: {label!r}")
+        result[row["news_id"]] = label == "ai"
+    return result
 
 
 def predictions_from_rows(
@@ -113,6 +157,10 @@ def predictions_from_rows(
             continue
         if value.lower() in ("true", "false"):
             result[row["news_id"]] = value.lower() == "true"
+        else:
+            raise ValueError(
+                f"invalid prediction value for {row.get('news_id', '')}: {value!r}"
+            )
     return result
 
 

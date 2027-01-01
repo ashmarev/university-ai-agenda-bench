@@ -49,11 +49,21 @@ def binary_report(
         else 0.0
     )
     covered = tp + fp + fn + counts["tn"]
+    gold_positive = sum(1 for value in gold.values() if value)
+    covered_positive = tp + fn
+    uncovered = len(gold) - covered
+    uncovered_positive = gold_positive - covered_positive
+    strict_recall = tp / gold_positive if gold_positive else 0.0
     return {
         "label": label,
         "coverage": covered,
         "gold_total": len(gold),
-        "gold_positive": sum(1 for value in gold.values() if value),
+        "gold_positive": gold_positive,
+        "covered_positive": covered_positive,
+        "uncovered": uncovered,
+        "uncovered_positive": uncovered_positive,
+        "strict_fn": fn + uncovered_positive,
+        "strict_recall": round(strict_recall, 3),
         **counts,
         "precision": round(precision, 3),
         "recall": round(recall, 3),
@@ -100,6 +110,8 @@ def format_report(report: Mapping[str, Any]) -> str:
         f"{report['label']}: P={report['precision']:.2f} "
         f"R={report['recall']:.2f} F1={report['f1']:.2f} "
         f"(покрытие {report['coverage']}/{report['gold_total']}; "
+        f"непокрытых positive={report['uncovered_positive']}; "
+        f"strict R={report['strict_recall']:.2f}; "
         f"TP={report['tp']} FP={report['fp']} FN={report['fn']} TN={report['tn']})"
     )
 
