@@ -19,8 +19,8 @@
 Пересчитать метрики офлайн:
 
 ```bash
-python benchmark.py demo --split core --mask-only
-python benchmark.py demo --split full --mask-only
+python benchmark/benchmark.py demo --split core --mask-only
+python benchmark/benchmark.py demo --split full --mask-only
 ```
 
 Метрики получены по предвычисленным ответам из

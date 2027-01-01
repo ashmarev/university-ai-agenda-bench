@@ -195,8 +195,8 @@ Qwen4 — 19/29 (65,5%). Для высокого recall LLM лучше
 Воспроизведение:
 
 ```bash
-python benchmark.py demo --split full
-python benchmark.py demo --split full --mask-only
+python benchmark/benchmark.py demo --split full
+python benchmark/benchmark.py demo --split full --mask-only
 ```
 
 Ноутбук для живого прогона LLM:

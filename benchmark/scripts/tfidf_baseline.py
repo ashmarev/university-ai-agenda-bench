@@ -33,7 +33,7 @@ def main() -> int:
     records = [cached.get(row["news_id"]) for row in rows]
     if any(record is None or record.get("status") != "ok" for record in records):
         print("Нет полного локального кэша текстов для Q4: сначала запустите "
-              "`python benchmark.py fetch --split full`.")
+              "`python benchmark/benchmark.py fetch --split full`.")
         return 1
 
     ids = [row["news_id"] for row in rows]

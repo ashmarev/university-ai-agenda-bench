@@ -2,9 +2,9 @@
 """Command-line entry point for the University AI Agenda Bench.
 
 Examples:
-    python benchmark.py demo
-    python benchmark.py fetch --split core
-    python benchmark.py rules --split core
+    python benchmark/benchmark.py demo
+    python benchmark/benchmark.py fetch --split core
+    python benchmark/benchmark.py rules --split core
 """
 
 from __future__ import annotations
@@ -14,11 +14,13 @@ import json
 import sys
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
 from uab import data, metrics
 from uab.fetch import fetch_texts
 from uab.models import predict_rules
 
-ROOT = Path(__file__).resolve().parent
 DEFAULT_TEXTS = ROOT / "cache" / "texts.jsonl"
 
 
@@ -129,7 +131,7 @@ def cmd_rules(args: argparse.Namespace) -> int:
     if not records:
         print(
             f"Нет локальных текстов в {args.texts}. "
-            "Сначала: python benchmark.py fetch --split core"
+            "Сначала: python benchmark/benchmark.py fetch --split core"
         )
         return 1
     predictions = predict_rules(records)
