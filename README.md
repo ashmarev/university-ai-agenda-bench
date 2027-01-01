@@ -1,4 +1,4 @@
-# University AI Agenda Bench
+# University AI Agenda Dataset with Methods Benchmark
 
 Открытый исследовательский проект по разработке и оценке методов обнаружения
 ИИ-повестки в университетских новостных потоках. Первая версия — HSE-SPB 2026
