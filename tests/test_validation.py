@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from uab import data
+from benchmark.uab import data
 
 
 class ValidationTest(unittest.TestCase):

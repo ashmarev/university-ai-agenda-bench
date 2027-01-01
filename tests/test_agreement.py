@@ -1,6 +1,6 @@
 import unittest
 
-from uab.agreement import agreement_report, cohen_kappa
+from benchmark.uab.agreement import agreement_report, cohen_kappa
 
 
 class AgreementTest(unittest.TestCase):

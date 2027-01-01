@@ -17,9 +17,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from uab import data, metrics
-from uab.fetch import fetch_texts
-from uab.models import predict_rules
+from benchmark.uab import data, metrics
+from benchmark.uab.fetch import fetch_texts
+from benchmark.uab.models import predict_rules
 
 DEFAULT_TEXTS = ROOT / "cache" / "texts.jsonl"
 

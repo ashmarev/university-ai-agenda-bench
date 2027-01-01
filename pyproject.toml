@@ -12,4 +12,4 @@ license = {text = "MIT"}
 dependencies = ["requests>=2.31"]
 
 [tool.setuptools.packages.find]
-include = ["uab*"]
+include = ["benchmark*"]

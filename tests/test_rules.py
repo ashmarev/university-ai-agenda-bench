@@ -1,6 +1,6 @@
 import unittest
 
-from uab.rules import is_ai_relevant
+from benchmark.uab.rules import is_ai_relevant
 
 
 class RulesTest(unittest.TestCase):

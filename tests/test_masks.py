@@ -1,6 +1,6 @@
 import unittest
 
-from uab.masks import load_definition, match_names
+from benchmark.uab.masks import load_definition, match_names
 
 
 class MasksTest(unittest.TestCase):

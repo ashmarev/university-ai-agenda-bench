@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from typing import Iterable, Mapping
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "2026"
 EVENTS_PATH = DATA_DIR / "events.csv"
 PREDICTIONS_PATH = ROOT / "benchmark" / "predictions.csv"

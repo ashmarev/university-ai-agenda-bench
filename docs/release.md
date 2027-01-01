@@ -35,7 +35,7 @@ GitHub показывает `verified: false`; это отсутствие кр�
 
 ## Чек-лист релиза
 
-- [ ] версии в `pyproject.toml`, `CITATION.cff` и `uab/__init__.py` совпадают;
+- [ ] версии в `pyproject.toml`, `CITATION.cff` и `benchmark/uab/__init__.py` совпадают;
 - [ ] тесты проходят;
 - [ ] тег аннотированный и подписанный;
 - [ ] тег указывает на проверенный commit;

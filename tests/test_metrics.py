@@ -1,6 +1,6 @@
 import unittest
 
-from uab.metrics import best_threshold, binary_report, bootstrap_f1, wilson_interval
+from benchmark.uab.metrics import best_threshold, binary_report, bootstrap_f1, wilson_interval
 
 
 class MetricsTest(unittest.TestCase):
