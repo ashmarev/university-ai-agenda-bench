@@ -4,64 +4,6 @@
   "canonical_run": 1,
   "pricing_note": "Cost estimates use public per-million-token prices; actual provider billing was not queried. Cached-token discounts are not applied.",
   "models": {
-    "llm": {
-      "model": "yandexgpt-5.1",
-      "snapshot": "yandexgpt-5.1",
-      "runs": {
-        "1": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 8,
-          "fn": 0,
-          "precision": 0.771,
-          "recall": 1.0,
-          "f1": 0.871,
-          "tokens": {
-            "input_tokens": 133641,
-            "output_tokens": 5410,
-            "reasoning_tokens": 0,
-            "total_tokens": 139051
-          },
-          "cost_estimate_rub": 111.24,
-          "errors": 3
-        },
-        "2": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 7,
-          "fn": 0,
-          "precision": 0.794,
-          "recall": 1.0,
-          "f1": 0.885,
-          "tokens": {
-            "input_tokens": 133641,
-            "output_tokens": 5410,
-            "reasoning_tokens": 0,
-            "total_tokens": 139051
-          },
-          "cost_estimate_rub": 111.24,
-          "errors": 3
-        }
-      },
-      "run_agreement": {
-        "common_events": 130,
-        "agree": 129,
-        "disagree": 1
-      },
-      "tokens_total": {
-        "input_tokens": 267282,
-        "output_tokens": 10820,
-        "reasoning_tokens": 0,
-        "total_tokens": 278102
-      },
-      "cost_estimate_rub": 222.48,
-      "pricing": {
-        "input": 800.0,
-        "output": 800.0,
-        "source": "https://ai-agentura.ru/llm-prices/russian/",
-        "checked": "2026-11-24"
-      }
-    },
     "llm_deepseek": {
       "model": "deepseek-v4.1-flash-1214",
       "snapshot": "deepseek-v4.1-flash-1214",
@@ -411,5 +353,5 @@
       }
     }
   },
-  "total_cost_estimate_rub": 823.66
+  "total_cost_estimate_rub": 601.18
 }

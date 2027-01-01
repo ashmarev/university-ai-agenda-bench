@@ -6,15 +6,6 @@
     {
       "event_id": "hse-spb:2227",
       "news_id": "2227",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:2227",
-      "news_id": "2227",
       "method": "llm_alice",
       "model": "aliceai-llm",
       "gold": "not_ai",
@@ -429,15 +420,6 @@
     {
       "event_id": "hse-spb:29",
       "news_id": "29",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:29",
-      "news_id": "29",
       "method": "llm_alice",
       "model": "aliceai-llm",
       "gold": "not_ai",
@@ -488,15 +470,6 @@
       "gold": "not_ai",
       "prediction": "1",
       "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:2197",
-      "news_id": "2197",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "ai",
-      "prediction": "",
-      "error_type": "UNCOVERED"
     },
     {
       "event_id": "hse-spb:2197",
@@ -632,15 +605,6 @@
       "gold": "ai",
       "prediction": "0",
       "error_type": "FN"
-    },
-    {
-      "event_id": "hse-spb:2191",
-      "news_id": "2191",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
     },
     {
       "event_id": "hse-spb:2191",
@@ -825,15 +789,6 @@
     {
       "event_id": "hse-spb:2170",
       "news_id": "2170",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:2170",
-      "news_id": "2170",
       "method": "mask",
       "model": "mask_v0.3.3",
       "gold": "not_ai",
@@ -947,15 +902,6 @@
       "gold": "not_ai",
       "prediction": "1",
       "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:2161",
-      "news_id": "2161",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "ai",
-      "prediction": "",
-      "error_type": "UNCOVERED"
     },
     {
       "event_id": "hse-spb:2161",
@@ -1032,15 +978,6 @@
     {
       "event_id": "hse-spb:2163",
       "news_id": "2163",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:2163",
-      "news_id": "2163",
       "method": "llm_alice",
       "model": "aliceai-llm",
       "gold": "not_ai",
@@ -1088,15 +1025,6 @@
       "news_id": "1615",
       "method": "embeddings_0_08",
       "model": "embeddings_0.08",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:1616",
-      "news_id": "1616",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
       "gold": "not_ai",
       "prediction": "1",
       "error_type": "FP"
@@ -1203,15 +1131,6 @@
     {
       "event_id": "hse-spb:1610",
       "news_id": "1610",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "gold": "not_ai",
-      "prediction": "",
-      "error_type": "UNCOVERED"
-    },
-    {
-      "event_id": "hse-spb:1610",
-      "news_id": "1610",
       "method": "llm_alice",
       "model": "aliceai-llm",
       "gold": "not_ai",
@@ -1232,15 +1151,6 @@
       "news_id": "1610",
       "method": "embeddings_0_08",
       "model": "embeddings_0.08",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:1611",
-      "news_id": "1611",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
       "gold": "not_ai",
       "prediction": "1",
       "error_type": "FP"
@@ -1277,15 +1187,6 @@
       "news_id": "1611",
       "method": "mask_v0_2_0",
       "model": "mask_v0.2.0",
-      "gold": "not_ai",
-      "prediction": "1",
-      "error_type": "FP"
-    },
-    {
-      "event_id": "hse-spb:6461",
-      "news_id": "6461",
-      "method": "llm",
-      "model": "yandexgpt-5.1",
       "gold": "not_ai",
       "prediction": "1",
       "error_type": "FP"

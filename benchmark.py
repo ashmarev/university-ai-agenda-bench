@@ -5,20 +5,18 @@ Examples:
     python benchmark.py demo
     python benchmark.py fetch --split core
     python benchmark.py rules --split core
-    python benchmark.py llm --split core --limit 20
 """
 
 from __future__ import annotations
 
 import argparse
-import csv
 import json
 import sys
 from pathlib import Path
 
 from uab import data, metrics
 from uab.fetch import fetch_texts
-from uab.models import YandexLLM, predict_rules
+from uab.models import predict_rules
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_TEXTS = ROOT / "cache" / "texts.jsonl"
@@ -49,7 +47,6 @@ def _print_split(
         ("rules", "правила"),
         ("embeddings_0_08", "эмбеддинги, порог 0.08"),
         ("tfidf_logreg", "TF-IDF + логистическая регрессия"),
-        ("llm", "LLM (YandexGPT 5.1)"),
         ("llm_deepseek", "LLM (DeepSeek V4.1 Flash)"),
         ("llm_alice", "LLM (Alice AI)"),
         ("llm_alice_flash", "LLM (Alice AI Flash)"),
@@ -149,52 +146,6 @@ def cmd_rules(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_llm(args: argparse.Namespace) -> int:
-    records, gold, selected = _live_records(args)
-    if not records:
-        print(
-            f"Нет локальных текстов в {args.texts}. "
-            "Сначала: python benchmark.py fetch --split core"
-        )
-        return 1
-    client = YandexLLM(model=args.model)
-    if not client.available:
-        print(
-            "Нет ключей: задайте YANDEX_API_KEY и YANDEX_FOLDER_ID "
-            "(или API_KEY и FOLDER_ID)."
-        )
-        return 1
-    predictions, confidences, failed = client.predict(
-        records, limit=args.limit, delay=args.delay
-    )
-    report = metrics.binary_report(
-        predictions, gold, f"LLM {args.model} (живой прогон)"
-    )
-    print(
-        f"Загружено текстов: {len(records)} из {len(selected)}; "
-        f"ошибок API: {failed}; метрика по доступным строкам."
-    )
-    print(metrics.format_report(report))
-    if args.out:
-        out = Path(args.out)
-        out.parent.mkdir(parents=True, exist_ok=True)
-        with out.open("w", encoding="utf-8", newline="") as handle:
-            writer = csv.DictWriter(
-                handle, fieldnames=["news_id", "prediction", "confidence"]
-            )
-            writer.writeheader()
-            for news_id in sorted(predictions):
-                writer.writerow(
-                    {
-                        "news_id": news_id,
-                        "prediction": "1" if predictions[news_id] else "0",
-                        "confidence": f"{confidences.get(news_id, 0.0):.3f}",
-                    }
-                )
-        print(f"Предсказания сохранены: {out}")
-    return 0
-
-
 def cmd_eval(args: argparse.Namespace) -> int:
     manifest = data.load_manifest()
     selected = data.select_split(manifest, args.split)
@@ -242,15 +193,6 @@ def build_parser() -> argparse.ArgumentParser:
     rules_parser.add_argument("--texts", default=str(DEFAULT_TEXTS))
     rules_parser.add_argument("--out", default="", help="CSV для предсказаний")
     rules_parser.set_defaults(func=cmd_rules)
-
-    llm = sub.add_parser("llm", help="опционально: прогнать YandexGPT на локальных текстах")
-    llm.add_argument("--split", choices=["core", "full"], default="core")
-    llm.add_argument("--texts", default=str(DEFAULT_TEXTS))
-    llm.add_argument("--model", default="yandexgpt-5.1")
-    llm.add_argument("--limit", type=int, default=0)
-    llm.add_argument("--delay", type=float, default=1.0)
-    llm.add_argument("--out", default=str(ROOT / "cache" / "llm_predictions.csv"))
-    llm.set_defaults(func=cmd_llm)
 
     evaluation = sub.add_parser("eval", help="оценить CSV с колонкой предсказаний")
     evaluation.add_argument("--predictions", required=True)

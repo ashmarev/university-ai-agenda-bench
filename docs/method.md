@@ -65,7 +65,7 @@ Q4 менее точны: строгий recall 0,55 против 1,00 у мас
 
 Предвычисленные ответы лежат в long-format файле
 [`data/2026/predictions.csv`](../data/2026/predictions.csv):
-маска, правила, эмбеддинги (порог 0.08), YandexGPT 5.1, DeepSeek V4.1 Flash
+маска, правила, эмбеддинги (порог 0.08), DeepSeek V4.1 Flash
 и Alice AI LLM (`aliceai-llm`), Alice AI LLM Flash (`aliceai-llm-flash`) и
 GLM 5.4 (`glm-5.4`), Qwen3.6-35B-A3B (`qwen3.6-35b-a3b`) и
 Qwen4-35B-A3B (`qwen4-35b-a3b`). Qwen-модели запускаются с

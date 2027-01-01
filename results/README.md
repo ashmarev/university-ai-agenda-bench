@@ -5,7 +5,7 @@
 - `hse-spb-2026-q4-alice-audit.json` — прогон Alice AI LLM: 130/133 покрытие, 3 content-filter отказа;
 - `hse-spb-2026-q4-alice-flash-audit.json` — Alice AI LLM Flash: 130/133, 3 content-filter отказа;
 - `hse-spb-2026-q4-glm54-audit.json` — GLM 5.4: 133/133, ошибок нет;
-- `hse-spb-2026-q4-metrics.json` — метрики маски, правил, эмбеддингов и семи
+- `hse-spb-2026-q4-metrics.json` — метрики маски, правил, эмбеддингов и шести
   LLM на full (133 Q4) и внутри маски (58 Q4), с 95% интервалами;
 - `hse-spb-2026-q4-run-manifest.json` — дата, prompt hash, параметры и
   покрытие LLM-прогонов;

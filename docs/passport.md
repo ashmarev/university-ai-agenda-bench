@@ -52,8 +52,8 @@
   инструкции разметчика): TF-IDF + логистическая регрессия (5-fold OOF)
   P=0,88/R=0,48/F1=0,62; маска P=0,50/R=1,00; правила P=0,95/R=0,66;
   DeepSeek V4.1 Flash P=1,00/R=0,66/F1=0,79 (133/133); GLM 5.4
-  P=1,00/R=0,66/F1=0,79 (133/133); YandexGPT 5.1 P=0,77/R=1,00/F1=0,87
-  (130/133); Alice AI LLM/Flash P=0,63/R=1,00/F1=0,77 (130/133); Qwen3.6
+  P=1,00/R=0,66/F1=0,79 (133/133); Alice AI LLM/Flash P=0,63/R=1,00/F1=0,77
+  (130/133); Qwen3.6
   P=0,75/R=0,93/F1=0,83 (133/133); Qwen4 P=1,00/R=0,66/F1=0,79 (133/133);
 - ноутбук проверки:
   `notebooks/hse-spb-2026-q4-check.ipynb`;
@@ -75,7 +75,7 @@
 |---|---|---|
 | GitHub | публичный репозиторий, issues, CI, хранение данных и кода | структура HSE-only репозитория, text-free политика, CI-тесты, issue #1 |
 | Yandex Compute Cloud | ВМ с развёрнутым пайплайном сбора и веб-интерфейса | развёртывание пайплайна в одном облачном контуре; модели вызываются через Yandex AI Studio |
-| Yandex AI Studio | LLM-разметка и проверка ИИ-повестки | API-ключи/folder, промпты, прогоны YandexGPT 5.1, DeepSeek V4.1 Flash, Alice AI LLM/Flash, GLM 5.4 и Qwen3.6/Qwen4, кэш ответов |
+| Yandex AI Studio | LLM-разметка и проверка ИИ-повестки | API-ключи/folder, промпты, прогоны DeepSeek V4.1 Flash, Alice AI LLM/Flash, GLM 5.4 и Qwen3.6/Qwen4, кэш ответов |
 | PostgreSQL | production-хранилище событий, ручной разметки, запусков сбора | схема таблиц, подключение через `.env`, ручная разметка и очередь проверки |
 | Google Colab | запуск ноутбука проверки | ссылка на ноутбук в репозитории, проверка метрик без локальной установки |
 | Yandex Cloud OpenAI-compatible Responses API | живой прогон LLM в Colab-ноутбуке | `YANDEX_CLOUD_FOLDER`, `YANDEX_CLOUD_API_KEY`, модель, версия prompt и temperature в ноутбуке |

@@ -2,19 +2,6 @@
   "dataset": "data/2026",
   "method": "errors on full Q4 (covered predictions)",
   "errors": {
-    "llm": {
-      "n": 8,
-      "event_ids": [
-        "hse-spb:1611",
-        "hse-spb:1616",
-        "hse-spb:2163",
-        "hse-spb:2170",
-        "hse-spb:2191",
-        "hse-spb:2227",
-        "hse-spb:29",
-        "hse-spb:6461"
-      ]
-    },
     "llm_deepseek": {
       "n": 10,
       "event_ids": [
@@ -120,54 +107,6 @@
     }
   },
   "pairwise": [
-    {
-      "left": "llm",
-      "right": "llm_deepseek",
-      "common_errors": 0,
-      "left_only": 8,
-      "right_only": 10,
-      "jaccard": 0.0
-    },
-    {
-      "left": "llm",
-      "right": "llm_alice",
-      "common_errors": 7,
-      "left_only": 1,
-      "right_only": 9,
-      "jaccard": 0.412
-    },
-    {
-      "left": "llm",
-      "right": "llm_alice_flash",
-      "common_errors": 7,
-      "left_only": 1,
-      "right_only": 9,
-      "jaccard": 0.412
-    },
-    {
-      "left": "llm",
-      "right": "llm_glm54",
-      "common_errors": 0,
-      "left_only": 8,
-      "right_only": 10,
-      "jaccard": 0.0
-    },
-    {
-      "left": "llm",
-      "right": "llm_qwen36",
-      "common_errors": 6,
-      "left_only": 2,
-      "right_only": 5,
-      "jaccard": 0.462
-    },
-    {
-      "left": "llm",
-      "right": "llm_qwen4",
-      "common_errors": 0,
-      "left_only": 8,
-      "right_only": 10,
-      "jaccard": 0.0
-    },
     {
       "left": "llm_deepseek",
       "right": "llm_alice",

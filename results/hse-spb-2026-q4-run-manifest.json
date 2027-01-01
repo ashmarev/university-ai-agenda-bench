@@ -5,11 +5,11 @@
   "code_version": "v1.0.0",
   "data": {
     "events_sha256": "b30821a4d2e5c3cc3c4f09801cce28e2787292d9dee95bb83acb34155e25ce43",
-    "predictions_sha256": "fc9fd0c7737595b2121a17ab7f4da4c0875af35829104475222d69f1c04cfd6b",
+    "predictions_sha256": "ea2e3c19ae201b96947182b618fcd5d29662954f3c96a591d0e4192f5cedb729",
     "mask_definition_sha256": "a3a39a2a0385d994513abce4f3828971a8acbef0bd3da154ac48647c542460c3",
     "mask_v0_2_0_sha256": "85a7b99f5fc868003e67fc6733e5ed71467e50179e7db3c2a7aaca7be14bbdad",
-    "llm_runs_sha256": "fc89eed1561c97ccebdae2a4955f5058e74b6571732bac4bc7d192c7640ced39",
-    "llm_run_summary_sha256": "a87721bc9341d9af6a1763d4473cd9a613b92ac9e1e1e853214d26cbd1237442"
+    "llm_runs_sha256": "e53957047c348b743e73a20c0ec116b1f15efa51ddbe28d13fced2cf08e0f91e",
+    "llm_run_summary_sha256": "cc9c49b6d60f4498612a21d83942e673da0b75d1174357eb66fd34a64a0b4e3c"
   },
   "prompt": {
     "version": "llm-prompt-v1",
@@ -18,74 +18,6 @@
     "source": "prompts/llm-prompt-v1.txt"
   },
   "models": [
-    {
-      "method": "llm",
-      "model": "yandexgpt-5.1",
-      "model_snapshot": "yandexgpt-5.1",
-      "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "llm-prompt-v1",
-      "prompt_sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
-      "temperature": 0.0,
-      "max_output_tokens": 1500,
-      "reasoning_effort": "default",
-      "text_char_limit": 5000,
-      "repeats": 2,
-      "coverage": 130,
-      "tokens_total": {
-        "input_tokens": 267282,
-        "output_tokens": 10820,
-        "reasoning_tokens": 0,
-        "total_tokens": 278102
-      },
-      "cost_estimate_rub": 222.48,
-      "run_agreement": {
-        "common_events": 130,
-        "agree": 129,
-        "disagree": 1
-      },
-      "pricing": {
-        "input": 800.0,
-        "output": 800.0,
-        "source": "https://ai-agentura.ru/llm-prices/russian/",
-        "checked": "2026-11-24"
-      },
-      "runs": {
-        "1": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 8,
-          "fn": 0,
-          "precision": 0.771,
-          "recall": 1.0,
-          "f1": 0.871,
-          "tokens": {
-            "input_tokens": 133641,
-            "output_tokens": 5410,
-            "reasoning_tokens": 0,
-            "total_tokens": 139051
-          },
-          "cost_estimate_rub": 111.24,
-          "errors": 3
-        },
-        "2": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 7,
-          "fn": 0,
-          "precision": 0.794,
-          "recall": 1.0,
-          "f1": 0.885,
-          "tokens": {
-            "input_tokens": 133641,
-            "output_tokens": 5410,
-            "reasoning_tokens": 0,
-            "total_tokens": 139051
-          },
-          "cost_estimate_rub": 111.24,
-          "errors": 3
-        }
-      }
-    },
     {
       "method": "llm_deepseek",
       "model": "deepseek-v4.1-flash-1214",
@@ -506,7 +438,7 @@
   "cost": {
     "measured": true,
     "basis": "public per-million-token prices; actual billing not queried; cache discounts not applied",
-    "total_estimate_rub": 823.66
+    "total_estimate_rub": 601.18
   },
   "release": "v1.0.0",
   "code_note": "Tag v1.0.0 points to the current main release state; v2.0.0 development is on branch v2.0.0.",
