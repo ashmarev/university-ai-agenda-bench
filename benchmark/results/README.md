@@ -13,7 +13,7 @@
 - `hse-spb-2026-q4-llm-runs.csv` — два прогона LLM с токенами по вызовам;
 - `hse-spb-2026-q4-llm-run-summary.json` — сводка повторов, стоимости и согласия;
 - TF-IDF + логистическая регрессия — 5-fold OOF baseline в `predictions.csv`
-  (метод `tfidf_logreg`), скрипт `scripts/tfidf_baseline.py`;
+  (метод `tfidf_logreg`), скрипт `../scripts/tfidf_baseline.py`;
 - [`../prompts/README.md`](../prompts/README.md) — реестр версий промптов и инструкции разметчика.
 
 Пересчитать метрики офлайн:
@@ -24,5 +24,5 @@ python benchmark.py demo --split full --mask-only
 ```
 
 Метрики получены по предвычисленным ответам из
-`data/2026/predictions.csv`; это снимок, а не автоматически
+`../predictions.csv`; это снимок, а не автоматически
 обновляемый результат.

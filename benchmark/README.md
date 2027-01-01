@@ -42,7 +42,7 @@
 - Стоимость обработки потока и одного обнаруженного релевантного материала.
 
 
-Протокол независимого теста: [`docs/holdout-protocol.md`](holdout-protocol.md).
+Протокол независимого теста: [`docs/holdout-protocol.md`](../docs/holdout-protocol.md).
 
 Основная таблица LLM — в разделе 2.4, **full Q4, 133 события**. Маска — входной
 фильтр кандидатов; её целевая метрика — **recall**, а не precision. Recall
@@ -93,7 +93,7 @@ held-out фолде. Поэтому это не независимый holdout �
 может быть другим. В каждом train-фолде было около 23 positive, поэтому это
 описательная нижняя граница, а не вывод о принципиальной непригодности
 TF-IDF.
-Запуск после загрузки текстов: `python scripts/tfidf_baseline.py`.
+Запуск после загрузки текстов: `python benchmark/scripts/tfidf_baseline.py`.
 
 ### 2.2. Эмбеддинги
 
@@ -116,7 +116,7 @@ recall 1,00. Поэтому маска выбрана как первый эта
 ложные срабатывания внутри маски допустимы, их снимает ручная разметка.
 Используется версия **v0.3.3**.
 
-- методология и полный список регулярок: [`docs/mask.md`](mask.md);
+- методология и полный список регулярок: [`docs/mask.md`](../docs/mask.md);
 - каноническое определение: [`data/2026/mask_definition.json`](../data/2026/mask_definition.json);
 - код сопоставления: [`uab/masks.py`](../uab/masks.py).
 
@@ -159,7 +159,7 @@ Q4 2026 участвовал в донастройке маски v0.3.3, поэ
 LLM запущены с каноническим `llm-prompt-v1` и `temperature 0.0`; этот prompt
 выведен из инструкции разметчика и требует, чтобы ИИ был основной темой, а не
 случайным упоминанием. Версии промптов и хеши — в
-[`prompts/README.md`](../prompts/README.md). Покрытие — число строк, для которых
+[`prompts/README.md`](prompts/README.md). Покрытие — число строк, для которых
 модель дала ответ; непокрытые строки не входят в расчёт.
 
 | Метод | Precision | Recall | F1 | Покрытие |
@@ -200,11 +200,11 @@ python benchmark.py demo --split full --mask-only
 ```
 
 Ноутбук для живого прогона LLM:
-[`notebooks/hse-spb-2026-q4-check.ipynb`](../notebooks/hse-spb-2026-q4-check.ipynb)
-([открыть в Colab](https://colab.research.google.com/github/ashmarev/university-ai-agenda-bench/blob/main/notebooks/hse-spb-2026-q4-check.ipynb)).
+[`notebooks/hse-spb-2026-q4-check.ipynb`](notebooks/hse-spb-2026-q4-check.ipynb)
+([открыть в Colab](https://colab.research.google.com/github/ashmarev/university-ai-agenda-bench/blob/main/benchmark/notebooks/hse-spb-2026-q4-check.ipynb)).
 Ноутбук рассчитан на Google Colab и разбит на разделы: маска; TF-IDF и
 логистическая регрессия; эмбеддинги; чистая LLM; каскад маска + LLM внутри
-маски. Промпт загружается из `prompts/llm-prompt-v1.txt`; тексты скачиваются
+маски. Промпт загружается из `benchmark/prompts/llm-prompt-v1.txt`; тексты скачиваются
 автоматически, вызов идёт в Yandex Cloud OpenAI-compatible Responses API через
 OpenAI SDK, метрики считаются на полном Q4 (133).
 
@@ -224,21 +224,21 @@ OpenAI SDK, метрики считаются на полном Q4 (133).
 ### Артефакты проверки
 
 - манифест запуска с хешами данных/prompt и параметрами моделей:
-  [`results/hse-spb-2026-q4-run-manifest.json`](../results/hse-spb-2026-q4-run-manifest.json);
+  [`results/hse-spb-2026-q4-run-manifest.json`](results/hse-spb-2026-q4-run-manifest.json);
 - реестр версий промптов и инструкции разметчика:
-  [`prompts/README.md`](../prompts/README.md) и [`prompts/manifest.json`](../prompts/manifest.json);
+  [`prompts/README.md`](prompts/README.md) и [`prompts/manifest.json`](prompts/manifest.json);
 - два прогона LLM с токенами по каждому вызову:
-  [`results/hse-spb-2026-q4-llm-runs.csv`](../results/hse-spb-2026-q4-llm-runs.csv);
+  [`results/hse-spb-2026-q4-llm-runs.csv`](results/hse-spb-2026-q4-llm-runs.csv);
 - сводка повторов, стоимость и согласие:
-  [`results/hse-spb-2026-q4-llm-run-summary.json`](../results/hse-spb-2026-q4-llm-run-summary.json);
+  [`results/hse-spb-2026-q4-llm-run-summary.json`](results/hse-spb-2026-q4-llm-run-summary.json);
 - реестр ошибок по `event_id` без текстов:
-  [`results/hse-spb-2026-q4-errors.json`](../results/hse-spb-2026-q4-errors.json);
+  [`results/hse-spb-2026-q4-errors.json`](results/hse-spb-2026-q4-errors.json);
 - пересечение ошибок LLM:
-  [`results/hse-spb-2026-q4-error-overlap.json`](../results/hse-spb-2026-q4-error-overlap.json);
+  [`results/hse-spb-2026-q4-error-overlap.json`](results/hse-spb-2026-q4-error-overlap.json);
 - черновик таксономии ошибок:
-  [`docs/error-taxonomy.md`](error-taxonomy.md);
+  [`docs/error-taxonomy.md`](../docs/error-taxonomy.md);
 - протокол независимого holdout:
-  [`docs/holdout-protocol.md`](holdout-protocol.md).
+  [`docs/holdout-protocol.md`](../docs/holdout-protocol.md).
 
 
 
@@ -249,7 +249,7 @@ OpenAI SDK, метрики считаются на полном Q4 (133).
   [arXiv:2601.05536](https://arxiv.org/abs/2601.05536),
   [DOI 10.1145/3786702](https://doi.org/10.1145/3786702). Схема
   «regex-маска → LLM поверх кандидатов» — частный случай task cascade;
-  подробнее — [`docs/references.md`](references.md).
+  подробнее — [`docs/references.md`](../docs/references.md).
 - Открытых русскоязычных наборов университетских новостей с ручной бинарной
   разметкой ИИ-повестки мы не нашли (январь 2027; поиск не был систематическим).
   Собственные корпуса проекта в этот поиск не входили: HSE-SPB Q4 опубликован,

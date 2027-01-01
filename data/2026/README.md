@@ -8,7 +8,7 @@
 | Файл | Строк | Что внутри |
 |---|---:|---|
 | `events.csv` | 133 | события Q4 HSE-SPB: `event_id`, `news_id`, вуз, год/квартал, метка, provenance, `in_core`, `in_mask`, `mask_version`, `text_sha256` |
-| `predictions.csv` | 1330 | long-format: `event_id`, `method`, модель, версия prompt, параметры запуска, prediction, confidence/score, `run_id` |
+| `benchmark/predictions.csv` | 1330 | long-format: `event_id`, `method`, модель, версия prompt, параметры запуска, prediction, confidence/score, `run_id` |
 | `mask_definition.json` | — | маска кандидатов v0.3.3: версия, нормализация, регулярки |
 | `mask_versions/v0.2.0.json` | — | архив маски v0.2.0, восстановлен из git-истории радара |
 
@@ -32,7 +32,7 @@
 
 ## Предсказания
 
-`predictions.csv` хранится в long-format: одна строка на событие и метод.
+`benchmark/predictions.csv` хранится в long-format: одна строка на событие и метод.
 Методы: маска v0.3.3, маска v0.2.0 (`mask_v0_2_0`), правила, эмбеддинги,
 TF-IDF + логистическая регрессия (`tfidf_logreg`),
 DeepSeek V4.1 Flash, Alice AI, GLM 5.4,

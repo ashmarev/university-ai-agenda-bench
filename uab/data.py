@@ -10,7 +10,7 @@ from typing import Iterable, Mapping
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "2026"
 EVENTS_PATH = DATA_DIR / "events.csv"
-PREDICTIONS_PATH = DATA_DIR / "predictions.csv"
+PREDICTIONS_PATH = ROOT / "benchmark" / "predictions.csv"
 MANIFEST_PATH = EVENTS_PATH
 LABELS_PATH = EVENTS_PATH
 DEFAULT_TEXTS_PATH = ROOT / "cache" / "texts.jsonl"

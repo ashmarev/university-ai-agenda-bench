@@ -64,14 +64,14 @@ Q4 менее точны: строгий recall 0,55 против 1,00 у мас
 ## Методы
 
 Предвычисленные ответы лежат в long-format файле
-[`data/2026/predictions.csv`](../data/2026/predictions.csv):
+[`benchmark/predictions.csv`](../benchmark/predictions.csv):
 маска, правила, эмбеддинги (порог 0.08), DeepSeek V4.1 Flash
 и Alice AI LLM (`aliceai-llm`), GLM 5.4 (`glm-5.4`), Qwen3.6-35B-A3B
 (`qwen3.6-35b-a3b`) и
 Qwen4-35B-A3B (`qwen4-35b-a3b`). Qwen-модели запускаются с
 `reasoning_effort=none`. 
 Метрики считаются только по строкам с предсказанием; покрытие указывается
-рядом. Для канонического LLM-прогона используется `llm-prompt-v1` (выведенный из инструкции разметчика) и temperature 0.0; см. `prompts/README.md`. Порог
+рядом. Для канонического LLM-прогона используется `llm-prompt-v1` (выведенный из инструкции разметчика) и temperature 0.0; см. `benchmark/prompts/README.md`. Порог
 эмбеддингов подбирался на том же наборе, поэтому строка с лучшим порогом
 оптимистична.
 
@@ -83,7 +83,7 @@ Q4; признаки — заголовок и первые 5000 символо�
 `LogisticRegression(C=1.0, class_weight="balanced")`, порог 0.5. Это
 supervised baseline (использует метки Q4 в train-фолдах), поэтому он не
 является независимым holdout и не сравнивается как zero-shot LLM. Код:
-`scripts/tfidf_baseline.py`; результат на full Q4 — P=0,88/R=0,48/F1=0,62,
+`benchmark/scripts/tfidf_baseline.py`; результат на full Q4 — P=0,88/R=0,48/F1=0,62,
 внутри маски — P=0,93/R=0,48/F1=0,64.
 
 ## Ограничения

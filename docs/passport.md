@@ -56,8 +56,8 @@
   (130/133); Qwen3.6
   P=0,75/R=0,93/F1=0,83 (133/133); Qwen4 P=1,00/R=0,66/F1=0,79 (133/133);
 - ноутбук проверки:
-  `notebooks/hse-spb-2026-q4-check.ipynb`;
-- README и `results/hse-spb-2026-q4-metrics.json` — воспроизводимые метрики
+  `benchmark/notebooks/hse-spb-2026-q4-check.ipynb`;
+- README и `benchmark/results/hse-spb-2026-q4-metrics.json` — воспроизводимые метрики
   с 95% интервалами;
 - [`docs/holdout-protocol.md`](holdout-protocol.md), run manifest, error
   registry, error overlap, LLM run summary и two-run CSV — протокол и артефакты

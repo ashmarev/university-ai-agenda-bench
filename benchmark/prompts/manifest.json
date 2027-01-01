@@ -7,7 +7,7 @@
     "note": "Human annotators used this codebook; it is not the LLM prompt."
   },
   "llm-prompt-v1": {
-    "path": "prompts/llm-prompt-v1.txt",
+    "path": "benchmark/prompts/llm-prompt-v1.txt",
     "sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
     "kind": "LLM prompt",
     "used_for": "canonical v1.0.0 LLM runs",

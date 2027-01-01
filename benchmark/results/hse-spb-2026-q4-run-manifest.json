@@ -15,7 +15,7 @@
     "version": "llm-prompt-v1",
     "sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
     "text_char_limit": 5000,
-    "source": "prompts/llm-prompt-v1.txt"
+    "source": "benchmark/prompts/llm-prompt-v1.txt"
   },
   "models": [
     {
@@ -375,15 +375,15 @@
   "release": "v1.0.0",
   "code_note": "Tag v1.0.0 points to the current main release state; v2.0.0 development is on branch v2.0.0.",
   "repeats": 2,
-  "run_summary_file": "results/hse-spb-2026-q4-llm-run-summary.json",
-  "llm_runs_file": "results/hse-spb-2026-q4-llm-runs.csv",
+  "run_summary_file": "benchmark/results/hse-spb-2026-q4-llm-run-summary.json",
+  "llm_runs_file": "benchmark/results/hse-spb-2026-q4-llm-runs.csv",
   "baseline": {
     "method": "tfidf_logreg",
     "model": "tfidf_word12_logreg",
     "protocol": "5-fold stratified OOF on Q4; supervised, not independent holdout",
     "features": "title + text[:5000]; word 1-2, min_df=2, max_features=5000, sublinear_tf",
     "classifier": "LogisticRegression(C=1.0, class_weight=balanced), threshold 0.5",
-    "script": "scripts/tfidf_baseline.py"
+    "script": "benchmark/scripts/tfidf_baseline.py"
   },
   "prompts": {
     "annotation-instruction-v1": {
@@ -393,7 +393,7 @@
       "note": "Used by human annotators; not an LLM prompt."
     },
     "llm-prompt-v1": {
-      "path": "prompts/llm-prompt-v1.txt",
+      "path": "benchmark/prompts/llm-prompt-v1.txt",
       "sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
       "kind": "LLM prompt",
       "used_for": "canonical v1.0.0 LLM runs",

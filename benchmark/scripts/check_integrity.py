@@ -8,7 +8,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from uab import data, metrics
@@ -83,7 +83,7 @@ def main() -> int:
 
     wide = data.load_predictions()
     published = json.loads(
-        (ROOT / "results" / "hse-spb-2026-q4-metrics.json").read_text(encoding="utf-8")
+        (ROOT / "benchmark" / "results" / "hse-spb-2026-q4-metrics.json").read_text(encoding="utf-8")
     )
     for section, rows in (
         ("full", events),

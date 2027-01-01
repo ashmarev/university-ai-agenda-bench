@@ -6,7 +6,7 @@ Q4: 133 события, из них 121 double-blind и 12 single-human. Тек�
 v1.0.0; правила подписи и выпуска: [`docs/release.md`](docs/release.md).
 
 Методы, пример использования и результаты v1.0.0 — в отдельном отчёте
-[`docs/benchmark-v1.md`](docs/benchmark-v1.md).
+[`benchmark/README.md`](benchmark/README.md).
 
 ## Программа исследования
 
@@ -79,7 +79,7 @@ Q4 — 133 события: 121 `double_blind` и 12 `single_human`. Полный
 `university_role`, `year`, `quarter`, `url`, `published_at`, `label`,
 `label_source`, `label_note`, `annotation_provenance`, `in_core`, `in_mask`,
 `mask_version`, `text_sha256`. Согласие и метрики:
-[`results/hse-spb-2026-q4-agreement.json`](results/hse-spb-2026-q4-agreement.json).
+[`benchmark/results/hse-spb-2026-q4-agreement.json`](benchmark/results/hse-spb-2026-q4-agreement.json).
 Инструкция разметчика: [`docs/annotation-instructions.md`](docs/annotation-instructions.md).
 
 
@@ -101,7 +101,7 @@ python benchmark.py fetch --split full
 ```
 
 Описание методов, пример использования датасета и результаты —
-[`docs/benchmark-v1.md`](docs/benchmark-v1.md). Полный паспорт проекта —
+[`benchmark/README.md`](benchmark/README.md). Полный паспорт проекта —
 [`docs/passport.md`](docs/passport.md).
 
 ## Ограничения
@@ -115,7 +115,7 @@ python benchmark.py fetch --split full
 
 ## Документация
 
-- [`docs/benchmark-v1.md`](docs/benchmark-v1.md) — методы, результаты и пример использования;
+- [`benchmark/README.md`](benchmark/README.md) — методы, результаты и пример использования;
 - [`docs/passport.md`](docs/passport.md) — паспорт решения;
 - [`docs/presentation.pptx`](docs/presentation.pptx) — презентация;
 - [`data/2026/README.md`](data/2026/README.md) — схема файлов и полей;
