@@ -192,33 +192,6 @@
           ]
         }
       },
-      "llm_alice_flash": {
-        "label": "llm_alice_flash",
-        "coverage": 130,
-        "gold_total": 133,
-        "gold_positive": 29,
-        "tp": 27,
-        "fp": 16,
-        "fn": 0,
-        "tn": 87,
-        "precision": 0.628,
-        "recall": 1.0,
-        "f1": 0.771,
-        "ci95": {
-          "precision": [
-            0.47859538265273166,
-            0.7562386110622568
-          ],
-          "recall": [
-            0.8754409628553641,
-            1.0
-          ],
-          "f1": [
-            0.6530612244897959,
-            0.8709677419354839
-          ]
-        }
-      },
       "llm_glm54": {
         "label": "llm_glm54",
         "coverage": 133,
@@ -470,33 +443,6 @@
       },
       "llm_alice": {
         "label": "llm_alice",
-        "coverage": 56,
-        "gold_total": 58,
-        "gold_positive": 29,
-        "tp": 27,
-        "fp": 13,
-        "fn": 0,
-        "tn": 16,
-        "precision": 0.675,
-        "recall": 1.0,
-        "f1": 0.806,
-        "ci95": {
-          "precision": [
-            0.52017458088898,
-            0.7991568303733828
-          ],
-          "recall": [
-            0.8754409628553641,
-            1.0
-          ],
-          "f1": [
-            0.696969696969697,
-            0.8985507246376812
-          ]
-        }
-      },
-      "llm_alice_flash": {
-        "label": "llm_alice_flash",
         "coverage": 56,
         "gold_total": 58,
         "gold_positive": 29,

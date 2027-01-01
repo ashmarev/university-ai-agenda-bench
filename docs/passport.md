@@ -75,7 +75,7 @@
 |---|---|---|
 | GitHub | публичный репозиторий, issues, CI, хранение данных и кода | структура HSE-only репозитория, text-free политика, CI-тесты, issue #1 |
 | Yandex Compute Cloud | ВМ с развёрнутым пайплайном сбора и веб-интерфейса | развёртывание пайплайна в одном облачном контуре; модели вызываются через Yandex AI Studio |
-| Yandex AI Studio | LLM-разметка и проверка ИИ-повестки | API-ключи/folder, промпты, прогоны DeepSeek V4.1 Flash, Alice AI LLM/Flash, GLM 5.4 и Qwen3.6/Qwen4, кэш ответов |
+| Yandex AI Studio | LLM-разметка и проверка ИИ-повестки | API-ключи/folder, промпты, прогоны DeepSeek V4.1 Flash, Alice AI LLM, GLM 5.4 и Qwen3.6/Qwen4, кэш ответов |
 | PostgreSQL | production-хранилище событий, ручной разметки, запусков сбора | схема таблиц, подключение через `.env`, ручная разметка и очередь проверки |
 | Google Colab | запуск ноутбука проверки | ссылка на ноутбук в репозитории, проверка метрик без локальной установки |
 | Yandex Cloud OpenAI-compatible Responses API | живой прогон LLM в Colab-ноутбуке | `YANDEX_CLOUD_FOLDER`, `YANDEX_CLOUD_API_KEY`, модель, версия prompt и temperature в ноутбуке |

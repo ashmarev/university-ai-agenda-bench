@@ -120,64 +120,6 @@
         "checked": "2026-11-24"
       }
     },
-    "llm_alice_flash": {
-      "model": "aliceai-llm-flash",
-      "snapshot": "aliceai-llm-flash",
-      "runs": {
-        "1": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 16,
-          "fn": 0,
-          "precision": 0.628,
-          "recall": 1.0,
-          "f1": 0.771,
-          "tokens": {
-            "input_tokens": 133771,
-            "output_tokens": 7813,
-            "reasoning_tokens": 0,
-            "total_tokens": 141584
-          },
-          "cost_estimate_rub": 14.94,
-          "errors": 3
-        },
-        "2": {
-          "coverage": 130,
-          "tp": 27,
-          "fp": 16,
-          "fn": 0,
-          "precision": 0.628,
-          "recall": 1.0,
-          "f1": 0.771,
-          "tokens": {
-            "input_tokens": 133771,
-            "output_tokens": 8023,
-            "reasoning_tokens": 0,
-            "total_tokens": 141794
-          },
-          "cost_estimate_rub": 14.98,
-          "errors": 3
-        }
-      },
-      "run_agreement": {
-        "common_events": 130,
-        "agree": 130,
-        "disagree": 0
-      },
-      "tokens_total": {
-        "input_tokens": 267542,
-        "output_tokens": 15836,
-        "reasoning_tokens": 0,
-        "total_tokens": 283378
-      },
-      "cost_estimate_rub": 29.92,
-      "pricing": {
-        "input": 100.0,
-        "output": 200.0,
-        "source": "https://ai-agentura.ru/llm-prices/russian/",
-        "checked": "2026-11-24"
-      }
-    },
     "llm_glm54": {
       "model": "glm-5.4",
       "snapshot": "glm-5.4",
@@ -353,5 +295,5 @@
       }
     }
   },
-  "total_cost_estimate_rub": 601.18
+  "total_cost_estimate_rub": 571.26
 }

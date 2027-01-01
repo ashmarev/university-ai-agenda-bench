@@ -66,8 +66,8 @@ Q4 менее точны: строгий recall 0,55 против 1,00 у мас
 Предвычисленные ответы лежат в long-format файле
 [`data/2026/predictions.csv`](../data/2026/predictions.csv):
 маска, правила, эмбеддинги (порог 0.08), DeepSeek V4.1 Flash
-и Alice AI LLM (`aliceai-llm`), Alice AI LLM Flash (`aliceai-llm-flash`) и
-GLM 5.4 (`glm-5.4`), Qwen3.6-35B-A3B (`qwen3.6-35b-a3b`) и
+и Alice AI LLM (`aliceai-llm`), GLM 5.4 (`glm-5.4`), Qwen3.6-35B-A3B
+(`qwen3.6-35b-a3b`) и
 Qwen4-35B-A3B (`qwen4-35b-a3b`). Qwen-модели запускаются с
 `reasoning_effort=none`. 
 Метрики считаются только по строкам с предсказанием; покрытие указывается
@@ -92,7 +92,7 @@ supervised baseline (использует метки Q4 в train-фолдах), 
 - Q1–Q3 2026 — single-human, double blind впереди; размечаются все события,
   а не только кандидаты маски;
 - HSE-SPB 2026 использовался в настройке маски v0.3.3 — recall на нём in-sample;
-- Alice AI LLM и Flash отклонили 3 события из 133 по content policy (2 из них
+- Alice AI LLM отклонила 3 события из 133 по content policy (2 из них
   в маске); GLM 5.4 в v1.0.0 покрыл 133 из 133;
 - независимый holdout — СПбГУ (этап 3) и Herzen-2026 (этап 4, готовится) после заморозки маски;
 - adjudication в Q4 делал первый аннотатор, что может смещать решения в его

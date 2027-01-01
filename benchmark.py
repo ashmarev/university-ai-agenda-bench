@@ -49,7 +49,6 @@ def _print_split(
         ("tfidf_logreg", "TF-IDF + логистическая регрессия"),
         ("llm_deepseek", "LLM (DeepSeek V4.1 Flash)"),
         ("llm_alice", "LLM (Alice AI)"),
-        ("llm_alice_flash", "LLM (Alice AI Flash)"),
         ("llm_glm54", "LLM (GLM 5.4)"),
         ("llm_qwen36", "LLM (Qwen3.6-35B-A3B)"),
         ("llm_qwen4", "LLM (Qwen4-35B-A3B)"),
