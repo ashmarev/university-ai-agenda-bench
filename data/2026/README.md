@@ -11,6 +11,7 @@
 | `predictions.csv` | 1596 | long-format: `event_id`, `method`, модель, версия prompt, параметры запуска, prediction, confidence/score, `run_id` |
 | `mask_definition.json` | — | маска кандидатов v0.3.3: версия, нормализация, регулярки |
 | `mask_versions/v0.2.0.json` | — | архив маски v0.2.0, восстановлен из git-истории радара |
+| `l1_blind_manifest.csv` | 435 | text-free манифест полного 2026 года для L1 blind-разметки: `id`, вуз, дата, URL, `text_sha256` |
 
 ## События
 
@@ -38,6 +39,10 @@ TF-IDF + логистическая регрессия (`tfidf_logreg`),
 YandexGPT 5.1, DeepSeek V4.1 Flash, Alice AI, Alice AI Flash, GLM 5.4,
 Qwen3.6-35B-A3B, Qwen4-35B-A3B.
 Пустой `prediction` означает отсутствие ответа модели (покрытие).
+
+## L1 blind 2026
+
+`l1_blind_manifest.csv` — публичный text-free индекс 435 событий ВШЭ СПб за 2026 год для двойной слепой разметки L1. Полный рабочий файл с заголовками и текстами не публикуется по `docs/DATA_POLICY.md` и лежит в приватном радаре. В манифесте нет меток и текстов; поле `text_sha256` позволяет сверить локально загруженный текст.
 
 ## Ограничения
 
