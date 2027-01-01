@@ -31,7 +31,7 @@
 событиям года, а не только внутри маски; маска — high-recall фильтр. Поэтому
 метрики качества данных, включая recall маски, пересчитываются постоянно.
 Публичный релиз v1.0.0 — только HSE-SPB Q4: 133 события
-(`data/2026/events.csv`). Внутренний массив HSE-SPB за 2026 год содержит 435
+(`../../data/2026/events.csv`). Внутренний массив HSE-SPB за 2026 год содержит 435
 событий (Q1–Q3 — single-human); он не входит в публичный `events.csv` и нужен
 для контекста следующего этапа. Целевой итог этапов 2–4 — единый файл на год
 с HSE-SPB, СПбГУ и Herzen-2026 и отдельный long-format файл предсказаний.
@@ -41,11 +41,11 @@
 Публичный репозиторий:
 <https://github.com/ashmarev/university-ai-agenda-bench>.
 
-- `data/2026/events.csv` — 133 события Q4: 121 `double_blind` и
+- `../../data/2026/events.csv` — 133 события Q4: 121 `double_blind` и
   12 `single_human`; 29 `ai` / 104 `not_ai`; `predictions.csv` — long-format,
   `mask_definition.json` — определение маски; без текстов новостей;
-- маска v0.3.3: методология и регулярки — `docs/mask.md`,
-  `data/2026/mask_definition.json`;
+- маска v0.3.3: методология и регулярки — `mask.md`,
+  `../../data/2026/mask_definition.json`;
 - Q4 double-blind: согласие 108/121 (89,3%), Cohen’s κ = 0,669, 13
   расхождений, adjudication первым аннотатором;
 - оценка на full Q4 (133 события, prompt `llm-prompt-v1`, выведенный из
@@ -56,10 +56,10 @@
   (130/133); Qwen3.6
   P=0,75/R=0,93/F1=0,83 (133/133); Qwen4 P=1,00/R=0,66/F1=0,79 (133/133);
 - ноутбук проверки:
-  `benchmark/notebooks/hse-spb-2026-q4-check.ipynb`;
-- README и `benchmark/results/hse-spb-2026-q4-metrics.json` — воспроизводимые метрики
+  `../notebooks/hse-spb-2026-q4-check.ipynb`;
+- README и `../results/hse-spb-2026-q4-metrics.json` — воспроизводимые метрики
   с 95% интервалами;
-- [`docs/holdout-protocol.md`](holdout-protocol.md), run manifest, error
+- [`holdout-protocol.md`](holdout-protocol.md), run manifest, error
   registry, error overlap, LLM run summary и two-run CSV — протокол и артефакты
   проверки;
 - канонический `llm-prompt-v1` выведен из инструкции разметчика и требует,

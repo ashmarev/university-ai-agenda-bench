@@ -42,7 +42,7 @@
 - Стоимость обработки потока и одного обнаруженного релевантного материала.
 
 
-Протокол независимого теста: [`docs/holdout-protocol.md`](../docs/holdout-protocol.md).
+Протокол независимого теста: [`docs/holdout-protocol.md`](docs/holdout-protocol.md).
 
 Основная таблица LLM — в разделе 2.4, **full Q4, 133 события**. Маска — входной
 фильтр кандидатов; её целевая метрика — **recall**, а не precision. Recall
@@ -116,7 +116,7 @@ recall 1,00. Поэтому маска выбрана как первый эта
 ложные срабатывания внутри маски допустимы, их снимает ручная разметка.
 Используется версия **v0.3.3**.
 
-- методология и полный список регулярок: [`docs/mask.md`](../docs/mask.md);
+- методология и полный список регулярок: [`docs/mask.md`](docs/mask.md);
 - каноническое определение: [`data/2026/mask_definition.json`](../data/2026/mask_definition.json);
 - код сопоставления: [`uab/masks.py`](uab/masks.py).
 
@@ -236,9 +236,9 @@ OpenAI SDK, метрики считаются на полном Q4 (133).
 - пересечение ошибок LLM:
   [`results/hse-spb-2026-q4-error-overlap.json`](results/hse-spb-2026-q4-error-overlap.json);
 - черновик таксономии ошибок:
-  [`docs/error-taxonomy.md`](../docs/error-taxonomy.md);
+  [`docs/error-taxonomy.md`](docs/error-taxonomy.md);
 - протокол независимого holdout:
-  [`docs/holdout-protocol.md`](../docs/holdout-protocol.md).
+  [`docs/holdout-protocol.md`](docs/holdout-protocol.md).
 
 
 
@@ -249,7 +249,7 @@ OpenAI SDK, метрики считаются на полном Q4 (133).
   [arXiv:2601.05536](https://arxiv.org/abs/2601.05536),
   [DOI 10.1145/3786702](https://doi.org/10.1145/3786702). Схема
   «regex-маска → LLM поверх кандидатов» — частный случай task cascade;
-  подробнее — [`docs/references.md`](../docs/references.md).
+  подробнее — [`docs/references.md`](docs/references.md).
 - Открытых русскоязычных наборов университетских новостей с ручной бинарной
   разметкой ИИ-повестки мы не нашли (январь 2027; поиск не был систематическим).
   Собственные корпуса проекта в этот поиск не входили: HSE-SPB Q4 опубликован,

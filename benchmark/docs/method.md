@@ -40,13 +40,13 @@ Q4: 133 события. 121 строка — `double_blind`: две незави
 (`single_human`). Согласие первой и второй разметки на 121 строке: 108/121
 (89,3%), Cohen’s κ = 0,669, 13 расхождений. Одно финальное решение
 (`news_id` 8873) пересмотрено с `ai` на `not_ai` после adjudication.
-Инструкция разметчика — [`annotation-instructions.md`](annotation-instructions.md).
+Инструкция разметчика — [`annotation-instructions.md`](../../docs/annotation-instructions.md).
 
 ## Маска
 
 High-recall маска v0.3.3; подробности и регулярки —
 [`mask.md`](mask.md) и
-[`data/2026/mask_definition.json`](../data/2026/mask_definition.json).
+[`data/2026/mask_definition.json`](../../data/2026/mask_definition.json).
 Маска использовалась как дешёвый high-recall фильтр, чтобы не отправлять в LLM
 весь поток и экономить токены; ручная разметка, включая внешние события,
 выполнялась независимо от её предсказаний. Эмбеддинги как первичный фильтр на
@@ -64,14 +64,14 @@ Q4 менее точны: строгий recall 0,55 против 1,00 у мас
 ## Методы
 
 Предвычисленные ответы лежат в long-format файле
-[`benchmark/predictions.csv`](../benchmark/predictions.csv):
+[`benchmark/predictions.csv`](../predictions.csv):
 маска, правила, эмбеддинги (порог 0.08), DeepSeek V4.1 Flash
 и Alice AI LLM (`aliceai-llm`), GLM 5.4 (`glm-5.4`), Qwen3.6-35B-A3B
 (`qwen3.6-35b-a3b`) и
 Qwen4-35B-A3B (`qwen4-35b-a3b`). Qwen-модели запускаются с
 `reasoning_effort=none`. 
 Метрики считаются только по строкам с предсказанием; покрытие указывается
-рядом. Для канонического LLM-прогона используется `llm-prompt-v1` (выведенный из инструкции разметчика) и temperature 0.0; см. `benchmark/prompts/README.md`. Порог
+рядом. Для канонического LLM-прогона используется `llm-prompt-v1` (выведенный из инструкции разметчика) и temperature 0.0; см. `../prompts/README.md`. Порог
 эмбеддингов подбирался на том же наборе, поэтому строка с лучшим порогом
 оптимистична.
 
@@ -83,7 +83,7 @@ Q4; признаки — заголовок и первые 5000 символо�
 `LogisticRegression(C=1.0, class_weight="balanced")`, порог 0.5. Это
 supervised baseline (использует метки Q4 в train-фолдах), поэтому он не
 является независимым holdout и не сравнивается как zero-shot LLM. Код:
-`benchmark/scripts/tfidf_baseline.py`; результат на full Q4 — P=0,88/R=0,48/F1=0,62,
+`../scripts/tfidf_baseline.py`; результат на full Q4 — P=0,88/R=0,48/F1=0,62,
 внутри маски — P=0,93/R=0,48/F1=0,64.
 
 ## Ограничения

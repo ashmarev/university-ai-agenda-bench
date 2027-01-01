@@ -3,7 +3,7 @@
 Открытый исследовательский проект по разработке и оценке методов обнаружения
 ИИ-повестки в университетских новостных потоках. Первая версия — HSE-SPB 2026
 Q4: 133 события, из них 121 double-blind и 12 single-human. Текущий релиз —
-v1.0.0; правила подписи и выпуска: [`docs/release.md`](docs/release.md).
+v1.0.0; правила подписи и выпуска: [`benchmark/docs/release.md`](benchmark/docs/release.md).
 
 Методы, пример использования и результаты v1.0.0 — в отдельном отчёте
 [`benchmark/README.md`](benchmark/README.md).
@@ -102,7 +102,7 @@ python benchmark/benchmark.py fetch --split full
 
 Описание методов, пример использования датасета и результаты —
 [`benchmark/README.md`](benchmark/README.md). Полный паспорт проекта —
-[`docs/passport.md`](docs/passport.md).
+[`benchmark/docs/passport.md`](benchmark/docs/passport.md).
 
 ## Ограничения
 
@@ -116,11 +116,11 @@ python benchmark/benchmark.py fetch --split full
 ## Документация
 
 - [`benchmark/README.md`](benchmark/README.md) — методы, результаты и пример использования;
-- [`docs/passport.md`](docs/passport.md) — паспорт решения;
-- [`docs/presentation.pptx`](docs/presentation.pptx) — презентация;
+- [`benchmark/docs/passport.md`](benchmark/docs/passport.md) — паспорт решения;
+- [`benchmark/docs/presentation.pptx`](benchmark/docs/presentation.pptx) — презентация;
 - [`data/2026/README.md`](data/2026/README.md) — схема файлов и полей;
 - [`docs/annotation-instructions.md`](docs/annotation-instructions.md) — инструкция разметчика;
-- [`docs/holdout-protocol.md`](docs/holdout-protocol.md) — протокол независимого теста;
+- [`benchmark/docs/holdout-protocol.md`](benchmark/docs/holdout-protocol.md) — протокол независимого теста;
 - [`docs/DATA_POLICY.md`](docs/DATA_POLICY.md) — политика данных;
-- [`docs/release.md`](docs/release.md) — релизный процесс;
+- [`benchmark/docs/release.md`](benchmark/docs/release.md) — релизный процесс;
 - [`CITATION.cff`](CITATION.cff) — цитирование.

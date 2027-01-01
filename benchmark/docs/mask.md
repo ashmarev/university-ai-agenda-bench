@@ -15,9 +15,9 @@
 - совпадение любого выражения — кандидат в маску.
 
 Каноническое определение и регулярки:
-[`data/2026/mask_definition.json`](../data/2026/mask_definition.json).
-Архив v0.2.0 — [`data/2026/mask_versions/v0.2.0.json`](../data/2026/mask_versions/v0.2.0.json).
-Код сопоставления — [`benchmark/uab/masks.py`](../benchmark/uab/masks.py).
+[`data/2026/mask_definition.json`](../../data/2026/mask_definition.json).
+Архив v0.2.0 — [`data/2026/mask_versions/v0.2.0.json`](../../data/2026/mask_versions/v0.2.0.json).
+Код сопоставления — [`benchmark/uab/masks.py`](../uab/masks.py).
 
 ## Правила
 
