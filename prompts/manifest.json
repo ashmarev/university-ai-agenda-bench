@@ -1,0 +1,23 @@
+{
+  "annotation-instruction-v1": {
+    "path": "docs/annotation-instructions.md",
+    "sha256": "5c952e8481a28abd9da2d4d461da7fe5772303d158517eba3f439401e044de9d",
+    "kind": "human codebook",
+    "used_for": "Q4 blind annotation",
+    "note": "Human annotators used this codebook; it is not the LLM prompt."
+  },
+  "llm-prompt-v1": {
+    "path": "prompts/llm-prompt-v1.txt",
+    "sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
+    "kind": "LLM prompt",
+    "used_for": "canonical LLM runs (v1.0.0)",
+    "note": "Prompt from the Colab notebook; it does not literally require AI to be the main topic."
+  },
+  "llm-prompt-instruction-v2": {
+    "path": "prompts/llm-prompt-instruction-v2.txt",
+    "sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
+    "kind": "LLM prompt",
+    "used_for": "instruction-prompt experiment",
+    "note": "Derived from the human annotation instruction; adds the main-topic requirement."
+  }
+}

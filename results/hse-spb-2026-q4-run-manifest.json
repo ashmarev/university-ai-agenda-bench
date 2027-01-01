@@ -5,17 +5,19 @@
   "code_version": "v1.0.0",
   "data": {
     "events_sha256": "b30821a4d2e5c3cc3c4f09801cce28e2787292d9dee95bb83acb34155e25ce43",
-    "predictions_sha256": "f47e0ae44bef1421af5de54d70142a20b2bf40bc8867fced2f90870e30948022",
+    "predictions_sha256": "da51b6f89a8db7713b3c4d66d90e56716e5db40a62c7cc053b5b3e7957ad2a91",
     "mask_definition_sha256": "a3a39a2a0385d994513abce4f3828971a8acbef0bd3da154ac48647c542460c3",
     "mask_v0_2_0_sha256": "85a7b99f5fc868003e67fc6733e5ed71467e50179e7db3c2a7aaca7be14bbdad",
     "llm_runs_sha256": "0ea0f67b070b67d0be615f03cb1d9e734a937671d222fdb4199e1e2f88ab2ba3",
-    "llm_run_summary_sha256": "9615517a40b7aa6d9356da4a838539b58ab6f56c489da6fec8dbbabd87838227"
+    "llm_run_summary_sha256": "9615517a40b7aa6d9356da4a838539b58ab6f56c489da6fec8dbbabd87838227",
+    "instruction_prompt_predictions_sha256": "ce2acba9a13b724f89f308b858ebea7271dc21c97da6960ca12ce71cf6e5ce38",
+    "instruction_prompt_summary_sha256": "701ed90d51a41b6fe3f6284df665feb8ac3f1579a314b8ae8bbf934d992100cb"
   },
   "prompt": {
-    "version": "notebook-2026-12-31",
+    "version": "llm-prompt-v1",
     "sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
     "text_char_limit": 5000,
-    "source": "notebooks/hse-spb-2026-q4-check.ipynb"
+    "source": "prompts/llm-prompt-v1.txt"
   },
   "models": [
     {
@@ -23,7 +25,7 @@
       "model": "yandexgpt-5.1",
       "model_snapshot": "yandexgpt-5.1",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -91,7 +93,7 @@
       "model": "deepseek-v4.1-flash-1214",
       "model_snapshot": "deepseek-v4.1-flash-1214",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -159,7 +161,7 @@
       "model": "aliceai-llm",
       "model_snapshot": "aliceai-llm",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -227,7 +229,7 @@
       "model": "aliceai-llm-flash",
       "model_snapshot": "aliceai-llm-flash",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -295,7 +297,7 @@
       "model": "glm-5.4",
       "model_snapshot": "glm-5.4",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -363,7 +365,7 @@
       "model": "qwen3.6-35b-a3b",
       "model_snapshot": "qwen3.6-35b-a3b",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -431,7 +433,7 @@
       "model": "qwen4-35b-a3b",
       "model_snapshot": "qwen4-35b-a3b",
       "snapshot_note": "Provider model ID; a separately dated snapshot was not exposed by the API.",
-      "prompt_version": "notebook-2026-12-31",
+      "prompt_version": "llm-prompt-v1",
       "prompt_sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
       "temperature": 0.0,
       "max_output_tokens": 1500,
@@ -519,5 +521,31 @@
     "features": "title + text[:5000]; word 1-2, min_df=2, max_features=5000, sublinear_tf",
     "classifier": "LogisticRegression(C=1.0, class_weight=balanced), threshold 0.5",
     "script": "scripts/tfidf_baseline.py"
+  },
+  "prompts": {
+    "annotation-instruction-v1": {
+      "path": "docs/annotation-instructions.md",
+      "sha256": "5c952e8481a28abd9da2d4d461da7fe5772303d158517eba3f439401e044de9d",
+      "kind": "human codebook",
+      "note": "Used by human annotators; not an LLM prompt."
+    },
+    "llm-prompt-v1": {
+      "path": "prompts/llm-prompt-v1.txt",
+      "sha256": "01f4ae6a7eb7aa442cf3f196769a24ccce3a4ebcd1005aee75d4935e47fd75e4",
+      "kind": "LLM prompt",
+      "used_for": "canonical v1.0.0 LLM runs"
+    },
+    "llm-prompt-instruction-v2": {
+      "path": "prompts/llm-prompt-instruction-v2.txt",
+      "sha256": "b58f3bb4ee9bc34333e0466794f1224ea368b80836f9cdfcd1bd0834f1ce6602",
+      "kind": "LLM prompt",
+      "used_for": "instruction-prompt experiment"
+    }
+  },
+  "instruction_prompt_run": {
+    "prompt_version": "llm-prompt-instruction-v2",
+    "summary_file": "results/hse-spb-2026-q4-instruction-prompt-summary.json",
+    "predictions_file": "results/hse-spb-2026-q4-instruction-prompt-predictions.csv",
+    "note": "One run per model, exact model IDs; no retries."
   }
 }

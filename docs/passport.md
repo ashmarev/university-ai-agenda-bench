@@ -48,7 +48,7 @@
   `data/2026/mask_definition.json`;
 - Q4 double-blind: согласие 108/121 (89,3%), Cohen’s κ = 0,669, 13
   расхождений, adjudication первым аннотатором;
-- оценка на full Q4 (133 события, prompt из ноутбука): TF-IDF + логистическая
+- оценка на full Q4 (133 события, prompt `llm-prompt-v1`): TF-IDF + логистическая
   регрессия (5-fold OOF) P=0,88/R=0,48/F1=0,62; маска P=0,50/R=1,00;
   правила P=0,95/R=0,66; DeepSeek V4.1 Flash P=0,79/R=0,90/F1=0,84
   (133/133); GLM 5.4 P=0,89/R=0,86/F1=0,88 (131/133); YandexGPT 5.1
@@ -62,7 +62,8 @@
   registry, error overlap, LLM run summary и two-run CSV — протокол и артефакты
   проверки;
 - ограничение: инструкция разметчика требует, чтобы ИИ был основной темой;
-  в промпте LLM такого требования нет — это может влиять на precision моделей.
+  в каноническом `llm-prompt-v1` такого требования нет; это может влиять на
+  precision моделей; `llm-prompt-instruction-v2` проверяет это отдельно.
 
 Внутренний радар на PostgreSQL используется для сбора, ручной разметки и
 дашборда; в публичный слой вынесены только метаданные, метки, маска и
@@ -77,7 +78,7 @@
 | Yandex AI Studio | LLM-разметка и проверка ИИ-повестки | API-ключи/folder, промпты, прогоны YandexGPT 5.1, DeepSeek V4.1 Flash, Alice AI LLM/Flash, GLM 5.4 и Qwen3.6/Qwen4, кэш ответов |
 | PostgreSQL | production-хранилище событий, ручной разметки, запусков сбора | схема таблиц, подключение через `.env`, ручная разметка и очередь проверки |
 | Google Colab | запуск ноутбука проверки | ссылка на ноутбук в репозитории, проверка метрик без локальной установки |
-| Yandex Cloud OpenAI-compatible Responses API | живой прогон LLM в Colab-ноутбуке | `YANDEX_CLOUD_FOLDER`, `YANDEX_CLOUD_API_KEY`, модель, prompt и temperature в ноутбуке |
+| Yandex Cloud OpenAI-compatible Responses API | живой прогон LLM в Colab-ноутбуке | `YANDEX_CLOUD_FOLDER`, `YANDEX_CLOUD_API_KEY`, модель, версия prompt и temperature в ноутбуке |
 
 ## 5. Продолжение работы
 

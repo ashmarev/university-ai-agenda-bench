@@ -14,7 +14,12 @@
 - `hse-spb-2026-q4-llm-runs.csv` — два прогона LLM с токенами по вызовам;
 - `hse-spb-2026-q4-llm-run-summary.json` — сводка повторов, стоимости и согласия;
 - TF-IDF + логистическая регрессия — 5-fold OOF baseline в `predictions.csv`
-  (метод `tfidf_logreg`), скрипт `scripts/tfidf_baseline.py`.
+  (метод `tfidf_logreg`), скрипт `scripts/tfidf_baseline.py`;
+- `hse-spb-2026-q4-instruction-prompt-summary.json` — метрики варианта
+  `llm-prompt-instruction-v2`;
+- `hse-spb-2026-q4-instruction-prompt-predictions.csv` — per-event ответы
+  этого варианта;
+- [`../prompts/README.md`](../prompts/README.md) — реестр версий промптов и инструкции разметчика.
 
 Пересчитать метрики офлайн:
 

@@ -1,4 +1,4 @@
-# Инструкция по заполнению blind-разметки HSE-SPB 2026 Q4
+# Инструкция по заполнению blind-разметки HSE-SPB 2026 Q4 (annotation-instruction-v1)
 
 Файл: `hse-spb_2026_q4_blind.csv`. Одна строка — одна новость.
 
