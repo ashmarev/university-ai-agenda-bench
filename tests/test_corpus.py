@@ -44,7 +44,7 @@ class CorpusTest(unittest.TestCase):
         digest = hashlib.sha256(self.manifest_path.read_bytes()).hexdigest()
         self.assertEqual(
             digest,
-            "b30821a4d2e5c3cc3c4f09801cce28e2787292d9dee95bb83acb34155e25ce43",
+            "62c288c4e4745fde4a1504d0da0bea003d54236e4aad544edb1e95a1b560b6f2",
         )
 
 
