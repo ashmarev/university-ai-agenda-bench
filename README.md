@@ -114,7 +114,8 @@ python benchmark/benchmark.py fetch --split full
 - Q1–Q3 размечены одним аннотатором и ещё не прошли double blind;
 - Q4 участвовал в настройке маски v0.3.3, поэтому recall маски на Q4 — in-sample;
 - adjudication в Q4 выполнял первый аннотатор;
-- полные тексты и заголовки не публикуются по `docs/DATA_POLICY.md`.
+- полные тексты и заголовки не публикуются по `docs/DATA_POLICY.md`;
+- публикация — единица корпуса, события и проекты отдельными сущностями пока не выделены; критерии качества — в [`docs/dataset-quality.md`](docs/dataset-quality.md).
 
 ## Документация
 
@@ -124,6 +125,7 @@ python benchmark/benchmark.py fetch --split full
 - [`data/2026/README.md`](data/2026/README.md) — схема файлов и полей;
 - [`docs/annotation-instructions.md`](docs/annotation-instructions.md) — инструкция разметчика;
 - [`benchmark/docs/holdout-protocol.md`](benchmark/docs/holdout-protocol.md) — протокол независимого теста;
+- [`docs/dataset-quality.md`](docs/dataset-quality.md) — критерии качества датасета университетских новостей;
 - [`docs/DATA_POLICY.md`](docs/DATA_POLICY.md) — политика данных;
 - [`benchmark/docs/release.md`](benchmark/docs/release.md) — релизный процесс;
 - [`CITATION.cff`](CITATION.cff) — цитирование.
