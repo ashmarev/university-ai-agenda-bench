@@ -15,4 +15,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s benchmark/tests -v
       - run: python benchmark/scripts/check_integrity.py
+      - run: python benchmark/scripts/check_freeze.py
       - run: python benchmark/benchmark.py demo

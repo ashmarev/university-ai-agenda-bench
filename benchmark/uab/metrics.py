@@ -184,11 +184,12 @@ def confidence_report(
     resamples: int = 2000,
     seed: int = 42,
 ) -> dict[str, tuple[float, float]]:
-    """95% CIs for precision, recall (Wilson) and F1 (bootstrap)."""
+    """95% CIs for precision, covered recall, strict recall and F1."""
     report = binary_report(predictions, gold)
     return {
         "precision": wilson_interval(report["tp"], report["tp"] + report["fp"]),
         "recall": wilson_interval(report["tp"], report["tp"] + report["fn"]),
+        "strict_recall": wilson_interval(report["tp"], report["gold_positive"]),
         "f1": bootstrap_f1(predictions, gold, resamples=resamples, seed=seed),
     }
 

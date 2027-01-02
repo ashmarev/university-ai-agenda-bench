@@ -1,6 +1,6 @@
 import unittest
 
-from benchmark.uab.metrics import best_threshold, binary_report, bootstrap_f1, wilson_interval
+from benchmark.uab.metrics import best_threshold, binary_report, bootstrap_f1, confidence_report, wilson_interval
 
 
 class MetricsTest(unittest.TestCase):
@@ -31,6 +31,15 @@ class MetricsTest(unittest.TestCase):
         self.assertEqual(report["strict_recall"], 0.5)
         self.assertEqual(report["uncovered"], 1)
         self.assertEqual(report["uncovered_positive"], 1)
+
+    def test_confidence_report_has_strict_recall(self):
+        gold = {"1": True, "2": True, "3": False}
+        predictions = {"1": True, "3": False}
+        report = confidence_report(predictions, gold, resamples=100, seed=1)
+        self.assertIn("recall", report)
+        self.assertIn("strict_recall", report)
+        self.assertEqual(report["recall"][1], 1.0)
+        self.assertLess(report["strict_recall"][0], 1.0)
 
     def test_wilson_interval(self):
         lower, upper = wilson_interval(29, 29)
